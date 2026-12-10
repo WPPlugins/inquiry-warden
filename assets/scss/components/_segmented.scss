@@ -1,0 +1,51 @@
+.inqw-segmented {
+    display: flex;
+    width: fit-content;
+    border: 1px solid var(--inqw-color-border);
+    border-radius: var(--inqw-radius-md);
+    overflow: hidden;
+
+    // Directly under the screen: line up with the left edge of the page content (same rule as the other blocks, but not stretched).
+    .inqw-app > & {
+        margin-left: max(var(--inqw-gutter), calc((100% - var(--inqw-page-max)) / 2 + var(--inqw-gutter)));
+        margin-right: auto;
+        width: fit-content;
+    }
+
+    &__button,
+    &__item {
+        min-height: 36px;
+        padding: 0 var(--inqw-spacing-md);
+        border: 0;
+        border-right: 1px solid var(--inqw-color-border);
+        background: var(--inqw-color-surface);
+        color: var(--inqw-color-text);
+        font: inherit;
+        font-weight: var(--inqw-font-weight-medium);
+        cursor: pointer;
+
+        &:last-child {
+            border-right: 0;
+        }
+
+        &:hover {
+            background: var(--inqw-color-surface-alt);
+        }
+
+        &:focus-visible {
+            outline: 2px solid var(--inqw-color-focus);
+            outline-offset: -2px;
+        }
+    }
+
+    // The selected button: Inbox marks it with a class, Alerts with aria-pressed.
+    &__button--active,
+    &__item[aria-pressed="true"] {
+        background: var(--inqw-color-primary);
+        color: var(--inqw-color-primary-contrast);
+
+        &:hover {
+            background: var(--inqw-color-primary-hover);
+        }
+    }
+}

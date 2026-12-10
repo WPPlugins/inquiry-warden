@@ -1,0 +1,32 @@
+.inqw-note {
+    margin: 0 0 var(--inqw-spacing-md);
+    padding: var(--inqw-spacing-md);
+    border: 1px solid var(--inqw-color-border);
+    border-radius: var(--inqw-radius-md);
+    background: var(--inqw-color-surface-alt);
+
+    &__meta {
+        margin: 0 0 var(--inqw-spacing-xs);
+        color: var(--inqw-color-muted);
+        font-size: 12px;
+        line-height: 16px;
+    }
+
+    &__content {
+        margin: 0;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+    }
+
+    &__actions {
+        display: flex;
+        gap: var(--inqw-spacing-md);
+        margin-top: var(--inqw-spacing-sm);
+    }
+
+    &__form {
+        display: flex;
+        flex-direction: column;
+        gap: var(--inqw-spacing-sm);
+    }
+}

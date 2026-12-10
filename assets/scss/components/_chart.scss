@@ -1,0 +1,45 @@
+.inqw-chart {
+    display: flex;
+    align-items: flex-end;
+    gap: 2px;
+    height: 140px;
+    margin: 0 0 var(--inqw-spacing-md);
+    padding: 0;
+    list-style: none;
+
+    &__item {
+        display: flex;
+        flex: 1 1 0;
+        flex-direction: column;
+        justify-content: flex-end;
+        align-items: center;
+        min-width: 0;
+        height: 100%;
+    }
+
+    &__bar {
+        display: block;
+        width: 100%;
+        height: var(--inqw-bar, 0%);
+        min-height: 1px;
+        border-radius: 2px 2px 0 0;
+        background: var(--inqw-color-primary);
+    }
+
+    &__label {
+        margin-top: 2px;
+        overflow: hidden;
+        color: var(--inqw-color-muted);
+        font-size: 10px;
+        text-overflow: clip;
+        white-space: nowrap;
+    }
+
+    &__value {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+    }
+}

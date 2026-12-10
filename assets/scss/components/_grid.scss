@@ -1,0 +1,27 @@
+// 12-column grid and page container. Column spans are generated: inqw-col-12|8|6|4|3. Collapses to one column on narrow screens.
+.inqw-page {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: var(--inqw-spacing-lg) var(--inqw-spacing-md);
+}
+
+.inqw-grid {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: var(--inqw-spacing-md);
+}
+
+@each $span in (12, 8, 6, 4, 3) {
+    .inqw-col-#{$span} {
+        grid-column: span $span;
+    }
+}
+
+@media (max-width: 782px) {
+    .inqw-col-8,
+    .inqw-col-6,
+    .inqw-col-4,
+    .inqw-col-3 {
+        grid-column: span 12;
+    }
+}

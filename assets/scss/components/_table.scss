@@ -1,0 +1,84 @@
+.inqw-table {
+    width: 100%;
+    border-collapse: collapse;
+
+    &__scroll {
+        overflow-x: auto;
+    }
+
+    &__head {
+        background: var(--inqw-color-surface-alt);
+    }
+
+    &__heading {
+        padding: 10px 20px;
+        text-align: center;
+        border-bottom: 1px solid var(--inqw-color-border);
+        font-size: 12px;
+        font-weight: var(--inqw-font-weight-medium);
+        line-height: 16px;
+        color: var(--inqw-color-muted);
+        white-space: nowrap;
+
+        &:first-child {
+            text-align: left;
+        }
+    }
+
+    &__heading--optional {
+        @media (max-width: 900px) {
+            display: none;
+        }
+    }
+
+    &__sort {
+        padding: 0;
+        border: 0;
+        background: none;
+        color: inherit;
+        font: inherit;
+        font-weight: var(--inqw-font-weight-medium);
+        cursor: pointer;
+
+        &:hover {
+            color: var(--inqw-color-text);
+        }
+
+        &:focus-visible {
+            outline: 2px solid var(--inqw-color-focus);
+            outline-offset: 2px;
+        }
+    }
+
+    &__row {
+        border-bottom: 1px solid var(--inqw-color-border);
+
+        &:last-child {
+            border-bottom: 0;
+        }
+    }
+
+    &__cell {
+        padding: 14px 20px;
+        text-align: center;
+        vertical-align: middle;
+
+        &:first-child {
+            text-align: left;
+        }
+    }
+
+    &__cell--optional {
+        @media (max-width: 900px) {
+            display: none;
+        }
+    }
+
+    &__cell--muted {
+        color: var(--inqw-color-muted);
+    }
+
+    &__cell--number {
+        font-variant-numeric: tabular-nums;
+    }
+}

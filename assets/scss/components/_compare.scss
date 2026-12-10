@@ -1,0 +1,19 @@
+.inqw-compare {
+    &__verdict {
+        margin: 0 0 var(--inqw-spacing-sm);
+    }
+
+    &__meta {
+        color: var(--inqw-color-muted);
+        font-size: 12px;
+        overflow-wrap: anywhere;
+    }
+
+    &__change {
+        margin-bottom: var(--inqw-spacing-sm);
+    }
+
+    &__error {
+        color: var(--inqw-color-danger);
+    }
+}

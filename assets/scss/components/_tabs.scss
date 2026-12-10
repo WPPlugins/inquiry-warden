@@ -1,0 +1,82 @@
+// Tab bar that splits a long screen into panels (Settings). assets/js/ui.js shows one panel at a time.
+.inqw-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--inqw-spacing-xs);
+    margin-bottom: var(--inqw-spacing-md);
+    border-bottom: 1px solid var(--inqw-color-border);
+
+    // Vertical menu on the side: the selected item gets a bar on the left.
+    &--side {
+        flex-direction: column;
+        flex-wrap: nowrap;
+        gap: var(--inqw-spacing-xs);
+        margin-bottom: 0;
+        border-bottom: 0;
+
+        @media (max-width: 960px) {
+            flex-direction: row;
+            flex-wrap: wrap;
+            border-bottom: 1px solid var(--inqw-color-border);
+        }
+    }
+
+    &--side &__tab {
+        margin-bottom: 0;
+        border-bottom: 0;
+        border-left: 2px solid transparent;
+        border-radius: 0;
+        text-align: left;
+
+        &[aria-selected="true"] {
+            border-left-color: var(--inqw-color-primary);
+            background: var(--inqw-color-surface);
+        }
+
+        @media (max-width: 960px) {
+            border-bottom: 2px solid transparent;
+            border-left: 0;
+
+            &[aria-selected="true"] {
+                border-bottom-color: var(--inqw-color-primary);
+            }
+        }
+    }
+
+    // A tab with unsaved changes.
+    &__tab--dirty::after {
+        content: "";
+        display: inline-block;
+        width: 8px;
+        height: 8px;
+        margin-left: var(--inqw-spacing-sm);
+        border-radius: var(--inqw-radius-md);
+        background: var(--inqw-color-primary);
+    }
+
+    &__tab {
+        margin-bottom: -1px;
+        padding: var(--inqw-spacing-sm) var(--inqw-spacing-md);
+        border: 0;
+        border-bottom: 2px solid transparent;
+        background: none;
+        color: var(--inqw-color-muted);
+        font: inherit;
+        font-weight: var(--inqw-font-weight-medium);
+        cursor: pointer;
+
+        &:hover {
+            color: var(--inqw-color-text);
+        }
+
+        &:focus-visible {
+            outline: 2px solid var(--inqw-color-focus);
+            outline-offset: -2px;
+        }
+
+        &[aria-selected="true"] {
+            border-bottom-color: var(--inqw-color-primary);
+            color: var(--inqw-color-text);
+        }
+    }
+}

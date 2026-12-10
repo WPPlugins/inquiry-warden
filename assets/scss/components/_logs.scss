@@ -1,0 +1,54 @@
+.inqw-logs {
+    &__causes {
+        max-width: 640px;
+        margin-top: var(--inqw-spacing-sm);
+    }
+
+    &__summary {
+        padding: var(--inqw-spacing-md);
+    }
+
+    &__summary-title {
+        margin: 0 0 var(--inqw-spacing-sm);
+        font-size: 14px;
+    }
+
+    &__summary-none {
+        margin: 0;
+        color: var(--inqw-color-muted);
+    }
+
+    &__chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--inqw-spacing-sm);
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    &__total {
+        margin: 0;
+        padding: var(--inqw-spacing-sm) var(--inqw-spacing-md) 0;
+        color: var(--inqw-color-muted);
+        font-size: 12px;
+    }
+
+    &__message {
+        overflow-wrap: anywhere;
+    }
+
+    &__details {
+        max-width: 640px;
+        max-height: 320px;
+        margin: var(--inqw-spacing-xs) 0 0;
+        padding: var(--inqw-spacing-sm);
+        overflow: auto;
+        border: 1px solid var(--inqw-color-border);
+        border-radius: var(--inqw-radius-md);
+        background: var(--inqw-color-surface);
+        font-size: 12px;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+    }
+}

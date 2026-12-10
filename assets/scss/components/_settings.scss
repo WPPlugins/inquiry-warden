@@ -1,0 +1,109 @@
+// Settings groups follow the design system's section layout: the title and help text on the left, the controls on the right.
+.inqw-settings {
+    &:is(section) {
+        display: grid;
+        grid-template-columns: minmax(200px, 280px) minmax(0, 1fr);
+        gap: var(--inqw-spacing-md) var(--inqw-spacing-lg);
+        align-items: start;
+        margin-top: var(--inqw-spacing-md);
+        padding: var(--inqw-spacing-lg);
+
+        @media (max-width: 782px) {
+            grid-template-columns: minmax(0, 1fr);
+        }
+    }
+
+    &:is(section) > * {
+        grid-column: 2;
+        min-width: 0;
+
+        @media (max-width: 782px) {
+            grid-column: 1;
+        }
+    }
+
+    &:is(section) > &__title {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    &:is(section) > &__title + &__help {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    &:is(section) > .inqw-field,
+    &:is(section) > &__check,
+    &:is(section) > &__help:not(&__title + &__help) {
+        max-width: 560px;
+    }
+
+    &__section {
+        display: grid;
+        grid-template-columns: minmax(200px, 280px) minmax(0, 1fr);
+        gap: var(--inqw-spacing-md) var(--inqw-spacing-lg);
+        align-items: start;
+        margin: 0;
+        padding: var(--inqw-spacing-lg);
+        border: 0;
+        border-bottom: 1px solid var(--inqw-color-border);
+
+        @media (max-width: 782px) {
+            grid-template-columns: minmax(0, 1fr);
+        }
+    }
+
+    // The legend is the section title; as a float it takes part in the grid.
+    &__section > legend {
+        float: left;
+        grid-column: 1;
+        grid-row: 1 / span 3;
+        width: 100%;
+    }
+
+    &__section > *:not(legend) {
+        grid-column: 2;
+        min-width: 0;
+        max-width: 560px;
+
+        @media (max-width: 782px) {
+            grid-column: 1;
+        }
+    }
+
+    &__title {
+        padding: 0;
+        font-size: 18px;
+        font-weight: var(--inqw-font-weight-medium);
+        line-height: 28px;
+    }
+
+    &__check {
+        display: flex;
+        align-items: flex-start;
+        gap: var(--inqw-spacing-sm);
+    }
+
+    &__help {
+        margin: 0;
+        color: var(--inqw-color-muted);
+        font-size: 13px;
+        line-height: 18px;
+    }
+
+    &__code {
+        display: block;
+        margin-top: var(--inqw-spacing-sm);
+        padding: var(--inqw-spacing-sm);
+        background: var(--inqw-color-surface-alt);
+        border-radius: var(--inqw-radius-sm);
+        overflow-wrap: anywhere;
+        user-select: all;
+    }
+
+    &__footer {
+        display: flex;
+        justify-content: flex-end;
+        padding: var(--inqw-spacing-md) var(--inqw-spacing-lg);
+    }
+}

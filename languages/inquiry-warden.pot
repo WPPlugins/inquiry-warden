@@ -1,0 +1,6176 @@
+# Copyright (C) 2026 Dolytro
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Inquiry Warden 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/inquiry-warden\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-10T14:14:10+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: inquiry-warden\n"
+
+#. Plugin Name of the plugin
+#: inquiry-warden.php
+#: includes/Admin/Chrome.php:71
+#: includes/Admin/Chrome.php:73
+#: includes/Admin/Menu.php:90
+#: includes/Admin/Menu.php:91
+#: includes/Privacy/Privacy.php:143
+msgid "Inquiry Warden"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: inquiry-warden.php
+msgid "https://inquirywarden.com"
+msgstr ""
+
+#. Description of the plugin
+#: inquiry-warden.php
+msgid "Check that your contact forms are still on the page and complete, and get an alert when one breaks."
+msgstr ""
+
+#. Author of the plugin
+#: inquiry-warden.php
+msgid "Dolytro"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:23
+msgid "The alerts could not be loaded."
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:24
+msgid "No open alerts"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:25
+msgid "Everything that is monitored is working. When a form fails its tests or stops sending notification emails, an alert appears here and an email is sent."
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:26
+#: includes/Admin/AnalyticsPage.php:24
+#: includes/Admin/AnalyticsPage.php:43
+#: includes/Admin/DashboardPage.php:64
+#: includes/Admin/FormsPage.php:255
+#: includes/Admin/InboxPage.php:60
+#: includes/Admin/InboxPage.php:177
+#: includes/Admin/InboxPage.php:229
+#: includes/Admin/LogsPage.php:29
+#: includes/Admin/LogsPage.php:36
+#: includes/Admin/RecoveryPage.php:28
+msgid "Form"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:27
+#: includes/Admin/AlertsPage.php:50
+#: includes/Admin/AnalyticsPage.php:93
+#: includes/Admin/FormsPage.php:165
+#: includes/Admin/SettingsPage.php:129
+msgid "Problem"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:28
+msgid "Since"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:29
+msgid "Times seen"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:30
+#: includes/Admin/SettingsPage.php:119
+#: includes/Admin/SettingsPage.php:176
+#: includes/Diagnostics/Report.php:219
+msgid "Email"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:31
+#: includes/Admin/DashboardPage.php:38
+#: includes/Admin/LogsPage.php:81
+#: includes/Admin/SettingsPage.php:117
+msgid "Critical"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:32
+#: includes/Admin/DashboardPage.php:41
+#: includes/Admin/DashboardPage.php:88
+#: includes/Admin/FormsPage.php:84
+#: includes/Admin/LogsPage.php:79
+#: includes/Admin/SettingsPage.php:116
+msgid "Warning"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:33
+#: includes/Admin/LogsPage.php:78
+#: includes/Admin/SettingsPage.php:115
+msgid "Info"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:34
+#: includes/Admin/AlertsPage.php:78
+msgid "Sent"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:35
+msgid "Not sent (error)"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:36
+msgid "Not sent: alerts are off"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:37
+msgid "Not sent: hourly limit"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:38
+#: includes/Admin/AlertsPage.php:92
+#: includes/Admin/DashboardPage.php:75
+msgid "Open"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:39
+#: includes/Admin/AlertsPage.php:82
+msgid "Resolved"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:40
+#: includes/Admin/FormsPage.php:128
+#: includes/Admin/FormsPage.php:314
+#: includes/Admin/InboxPage.php:158
+msgid "All"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:41
+#: includes/Admin/AnalyticsPage.php:69
+msgid "Lasted"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:42
+msgid "No resolved alerts yet."
+msgstr ""
+
+#. translators: 1: hours, 2: minutes
+#: includes/Admin/AlertsPage.php:44
+#: includes/Admin/AnalyticsPage.php:72
+#, php-format
+msgid "%1$d h %2$d min"
+msgstr ""
+
+#. translators: %d: minutes
+#: includes/Admin/AlertsPage.php:46
+#: includes/Admin/AnalyticsPage.php:74
+#, php-format
+msgid "%d min"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:47
+msgid "Recovery email sent"
+msgstr ""
+
+#. translators: %d: level
+#: includes/Admin/AlertsPage.php:49
+#, php-format
+msgid "Escalated (level %d)"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:51
+msgid "Severity"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:52
+#: includes/Admin/FormsPage.php:129
+#: includes/Admin/InboxPage.php:227
+#: includes/Admin/LogsPage.php:37
+msgid "From"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:53
+#: includes/Admin/FormsPage.php:130
+#: includes/Admin/LogsPage.php:38
+msgid "To"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:54
+#: includes/Admin/InboxPage.php:187
+#: includes/Admin/InboxPage.php:195
+#: includes/Admin/LogsPage.php:53
+msgid "Any"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:56
+#: includes/Admin/SettingsPage.php:109
+msgid "Form failing its tests"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:57
+#: includes/Admin/AnalyticsPage.php:101
+#: includes/Admin/SettingsPage.php:110
+msgid "Notification emails missing"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:58
+#: includes/Admin/AnalyticsPage.php:102
+#: includes/Admin/SettingsPage.php:111
+msgid "Notification emails failing"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:59
+#: includes/Admin/AnalyticsPage.php:103
+#: includes/Admin/SettingsPage.php:112
+msgid "A single email failure"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:60
+#: includes/Detection/Issues.php:122
+msgid "Far fewer submissions than usual"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:61
+msgid "Page much slower"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:62
+msgid "Form switching between working and failing"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:63
+msgid "Scheduled tests stopped"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:64
+msgid "A webhook keeps failing"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:66
+#: includes/Admin/DashboardPage.php:70
+#: includes/Admin/LogsPage.php:56
+msgid "Download CSV"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:67
+msgid "History"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:68
+msgid "What happened to this alert"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:69
+#: includes/Admin/FormsPage.php:358
+#: includes/Admin/InboxPage.php:255
+#: includes/Admin/InboxPage.php:265
+#: includes/Admin/Menu.php:128
+msgid "Close"
+msgstr ""
+
+#. translators: 1: total tests, 2: pass rate percent, 3: average ms
+#: includes/Admin/AlertsPage.php:70
+#: includes/Admin/FormsPage.php:152
+#: includes/Admin/FormsPage.php:347
+#: includes/Admin/InboxPage.php:244
+#: includes/Admin/LogsPage.php:70
+msgid "Previous"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:71
+#: includes/Admin/FormsPage.php:153
+#: includes/Admin/FormsPage.php:349
+#: includes/Admin/InboxPage.php:246
+#: includes/Admin/LogsPage.php:71
+msgid "Next"
+msgstr ""
+
+#. translators: 1: current page, 2: total pages
+#: includes/Admin/AlertsPage.php:73
+#: includes/Admin/FormsPage.php:33
+#: includes/Admin/InboxPage.php:51
+#: includes/Admin/LogsPage.php:73
+#, php-format
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:74
+msgid "No alert matches these filters."
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:76
+msgid "Opened"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:77
+msgid "Seen again"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:79
+msgid "Assignment"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:80
+msgid "Acknowledged"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:81
+msgid "Escalated"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:83
+msgid "Recovery sent"
+msgstr ""
+
+#. translators: %s: time
+#: includes/Admin/AlertsPage.php:86
+#, php-format
+msgid "Held for quiet hours until %s"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:87
+#: includes/Admin/LogsPage.php:43
+msgid "Likely causes"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:88
+#: includes/Admin/LogsPage.php:44
+msgid "Likely causes and what to do"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:89
+msgid "Next steps"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:90
+msgid "What to do next"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:91
+msgid "Do it now"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:93
+msgid "Running..."
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:94
+msgid "The alert is closed."
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:95
+msgid "The alert stays open."
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:96
+msgid "The forms were scanned again."
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:98
+msgid "The test passed."
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:99
+msgid "The test passed with warnings."
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:100
+msgid "The test still fails."
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:101
+msgid "Nothing could be tested."
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:103
+msgid "Recent changes before the failure"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:104
+msgid "No change to plugins, themes or WordPress was recorded before the failure; the cause is probably outside WordPress."
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:105
+msgid "This form is not failing right now."
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:106
+msgid "Other forms started failing at the same time: a site-wide change is likely."
+msgstr ""
+
+#. translators: 1: plugin, 2: plugin, 3: minutes
+#: includes/Admin/AlertsPage.php:108
+#, php-format
+msgid "Possible conflict: %1$s and %2$s changed within %3$d minutes of each other."
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:109
+#: includes/Admin/LogsPage.php:45
+msgid "No specific cause was found."
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:110
+#: includes/Admin/LogsPage.php:46
+msgid "Why we think so"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:111
+#: includes/Admin/LogsPage.php:47
+msgid "What to do"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:113
+#: includes/Admin/LogsPage.php:49
+msgid "Very likely"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:114
+#: includes/Admin/LogsPage.php:50
+msgid "Possible"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:115
+#: includes/Admin/LogsPage.php:51
+msgid "Less likely"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:117
+msgid "Owner"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:118
+msgid "Nobody"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:119
+msgid "Assign"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:120
+msgid "Acknowledge"
+msgstr ""
+
+#. translators: %s: user name
+#: includes/Admin/AlertsPage.php:122
+#, php-format
+msgid "Acknowledged by %s"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:123
+msgid "Choose a person"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:124
+#: includes/Admin/InboxPage.php:94
+#: includes/Submissions/Flags.php:44
+msgid "The change could not be saved."
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:125
+msgid "Alert settings"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:132
+#: includes/Admin/AnalyticsPage.php:146
+#: includes/Admin/DashboardPage.php:100
+#: includes/Admin/FormsPage.php:251
+#: includes/Admin/GuidePage.php:29
+#: includes/Admin/InboxPage.php:143
+#: includes/Admin/LogsPage.php:89
+#: includes/Admin/RecoveryPage.php:45
+#: includes/Admin/SettingsPage.php:153
+msgid "You do not have permission to view this page."
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:140
+#: includes/Admin/Chrome.php:20
+#: includes/Admin/Menu.php:100
+#: includes/Admin/SettingsPage.php:174
+#: includes/Admin/SettingsPage.php:244
+msgid "Alerts"
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:141
+msgid "Problems that need your attention. Each problem is reported once while it stays open."
+msgstr ""
+
+#: includes/Admin/AlertsPage.php:146
+msgid "Alert status"
+msgstr ""
+
+#. translators: %d: number of open alerts
+#: includes/Admin/AlertsPage.php:147
+#: includes/Diagnostics/HealthScore.php:58
+#: includes/Diagnostics/HealthScore.php:61
+#: includes/Diagnostics/HealthScore.php:64
+#: includes/Diagnostics/Report.php:233
+msgid "Open alerts"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:22
+msgid "The analytics could not be loaded."
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:23
+#: includes/Admin/DashboardPage.php:119
+msgid "Period"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:25
+#: includes/Admin/InboxPage.php:178
+msgid "All forms"
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/Admin/AnalyticsPage.php:27
+#, php-format
+msgid "Last %d days"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:28
+#: includes/Admin/AnalyticsPage.php:29
+#: includes/Admin/AnalyticsPage.php:44
+#: includes/Admin/DashboardPage.php:50
+#: includes/Admin/DashboardPage.php:65
+#: includes/Admin/FormsPage.php:58
+#: includes/Admin/FormsPage.php:261
+#: includes/Admin/InboxPage.php:170
+#: includes/Admin/InboxPage.php:224
+msgid "Submissions"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:30
+msgid "Per day (average)"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:31
+msgid "Change vs previous period"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:32
+msgid "Busiest hour"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:33
+msgid "No earlier data"
+msgstr ""
+
+#. translators: %d: number of submissions in the previous period
+#: includes/Admin/AnalyticsPage.php:35
+#, php-format
+msgid "Previous period: %d"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:36
+msgid "No submissions in this period yet."
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:37
+msgid "Submissions per day"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:38
+msgid "Busiest forms"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:39
+msgid "By hour of the day"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:40
+msgid "By day of the week"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:41
+msgid "Inbox status"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:42
+msgid "Processing outcome"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:45
+msgid "Share"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:46
+msgid "Form failures"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:47
+msgid "Failure rate"
+msgstr ""
+
+#. translators: 1: failed runs, 2: all runs
+#: includes/Admin/AnalyticsPage.php:49
+#, php-format
+msgid "%1$d of %2$d tests failed"
+msgstr ""
+
+#. translators: %d: failures in the previous period
+#: includes/Admin/AnalyticsPage.php:51
+#, php-format
+msgid "Previous period: %d failed"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:52
+#: includes/Admin/AnalyticsPage.php:63
+msgid "Outages"
+msgstr ""
+
+#. translators: %d: outages still open
+#: includes/Admin/AnalyticsPage.php:54
+#, php-format
+msgid "%d still open"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:55
+msgid "Mean time to recover"
+msgstr ""
+
+#. translators: %s: duration
+#: includes/Admin/AnalyticsPage.php:57
+#, php-format
+msgid "Longest: %s"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:58
+msgid "No finished tests in this period yet."
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:59
+msgid "Failed tests per day"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:60
+msgid "Least reliable forms"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:61
+msgid "What goes wrong"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:62
+msgid "Checks that fail most"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:64
+msgid "Tests"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:65
+#: includes/Admin/DashboardPage.php:67
+#: includes/Admin/DashboardPage.php:89
+#: includes/Admin/FormsPage.php:79
+#: includes/Admin/FormsPage.php:83
+#: includes/Admin/FormsPage.php:188
+#: includes/Admin/InboxPage.php:76
+#: includes/Admin/RecoveryPage.php:22
+msgid "Failed"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:66
+msgid "Rate"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:67
+#: includes/Admin/FormsPage.php:86
+#: includes/Admin/InboxPage.php:77
+msgid "Check"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:68
+#: includes/Admin/FormsPage.php:72
+msgid "Started"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:70
+msgid "still failing"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:75
+msgid "Email failures"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:76
+msgid "Email failure rate"
+msgstr ""
+
+#. translators: 1: failed emails, 2: all emails
+#: includes/Admin/AnalyticsPage.php:78
+#, php-format
+msgid "%1$d of %2$d emails failed"
+msgstr ""
+
+#. translators: %s: number of percentage points
+#: includes/Admin/AnalyticsPage.php:80
+#: includes/Admin/AnalyticsPage.php:113
+#, php-format
+msgid "%s points vs previous period"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:81
+msgid "Mail tests accepted"
+msgstr ""
+
+#. translators: 1: accepted, 2: all, 3: confirmed
+#: includes/Admin/AnalyticsPage.php:83
+#, php-format
+msgid "%1$d of %2$d accepted, %3$d confirmed received"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:84
+msgid "Mean time to fix email problems"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:85
+msgid "No email activity in this period yet."
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:86
+msgid "Failed emails per day"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:87
+msgid "Why emails failed"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:88
+msgid "Forms with email failures"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:89
+msgid "Email problems"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:90
+msgid "Reason"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:91
+msgid "Previous period"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:92
+msgid "Trend"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:95
+msgid "Rising"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:96
+msgid "Falling"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:97
+msgid "Unchanged"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:98
+msgid "New"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:105
+msgid "Conversion"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:106
+msgid "Conversion tracking is off. Turn it on in Settings to count how often your forms are shown (no cookies, no personal data)."
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:107
+msgid "Open Settings"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:108
+msgid "Form views"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:109
+msgid "Conversion rate"
+msgstr ""
+
+#. translators: 1: submissions, 2: views
+#: includes/Admin/AnalyticsPage.php:111
+#, php-format
+msgid "%1$d submissions from %2$d views"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:114
+msgid "No views counted in this period yet."
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:115
+msgid "There are more submissions than counted views, so the rate is not reliable (for example because visitors blocked scripts)."
+msgstr ""
+
+#. translators: %s: date
+#: includes/Admin/AnalyticsPage.php:117
+#, php-format
+msgid "Counting since %s."
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:118
+msgid "Conversion rate per day (%)"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:119
+msgid "Conversion by form"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:120
+msgid "Views"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:121
+msgid "Performance"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:122
+msgid "No speed measurements in this period yet. Run a test to measure."
+msgstr ""
+
+#. translators: 1: median, 2: 95th percentile (ms)
+#: includes/Admin/AnalyticsPage.php:124
+#, php-format
+msgid "median %1$d ms · 95 percent of tests under %2$d ms"
+msgstr ""
+
+#. translators: %s: percent change
+#: includes/Admin/AnalyticsPage.php:126
+#, php-format
+msgid "%s percent vs previous period"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:127
+msgid "Slow (3 s or more)"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:128
+msgid "Average page response per day (ms)"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:129
+msgid "Slowest pages"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:130
+msgid "Slowest forms"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:131
+#: includes/Admin/FormsPage.php:87
+#: includes/Admin/FormsPage.php:258
+#: includes/Admin/InboxPage.php:65
+msgid "Page"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:132
+msgid "Samples"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:133
+msgid "Average (ms)"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:134
+msgid "95th percentile (ms)"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:135
+msgid "Slowest (ms)"
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/Admin/AnalyticsPage.php:137
+#: includes/Admin/SettingsPage.php:100
+msgid "Sun"
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/Admin/AnalyticsPage.php:137
+#: includes/Admin/SettingsPage.php:100
+msgid "Mon"
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/Admin/AnalyticsPage.php:137
+#: includes/Admin/SettingsPage.php:100
+msgid "Tue"
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/Admin/AnalyticsPage.php:137
+#: includes/Admin/SettingsPage.php:100
+msgid "Wed"
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/Admin/AnalyticsPage.php:137
+#: includes/Admin/SettingsPage.php:100
+msgid "Thu"
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/Admin/AnalyticsPage.php:137
+#: includes/Admin/SettingsPage.php:100
+msgid "Fri"
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/Admin/AnalyticsPage.php:137
+#: includes/Admin/SettingsPage.php:100
+msgid "Sat"
+msgstr ""
+
+#. translators: %s: time zone
+#: includes/Admin/AnalyticsPage.php:139
+#: includes/Admin/SettingsPage.php:102
+#, php-format
+msgid "Times use the website time zone: %s."
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:154
+#: includes/Admin/Chrome.php:24
+#: includes/Admin/Menu.php:104
+msgid "Analytics"
+msgstr ""
+
+#: includes/Admin/AnalyticsPage.php:155
+msgid "How your forms are used. Real submissions only; test submissions made by this plugin are not counted."
+msgstr ""
+
+#: includes/Admin/Chrome.php:18
+#: includes/Admin/DashboardPage.php:108
+#: includes/Admin/Menu.php:99
+msgid "Overview"
+msgstr ""
+
+#: includes/Admin/Chrome.php:19
+#: includes/Admin/FormsPage.php:272
+#: includes/Admin/FormsPage.php:324
+#: includes/Admin/Menu.php:98
+msgid "Forms"
+msgstr ""
+
+#: includes/Admin/Chrome.php:21
+#: includes/Admin/InboxPage.php:151
+#: includes/Admin/InboxPage.php:155
+#: includes/Admin/Menu.php:101
+msgid "Inbox"
+msgstr ""
+
+#: includes/Admin/Chrome.php:22
+#: includes/Admin/Menu.php:102
+#: includes/Admin/RecoveryPage.php:53
+msgid "Recovery"
+msgstr ""
+
+#: includes/Admin/Chrome.php:23
+#: includes/Admin/LogsPage.php:97
+#: includes/Admin/Menu.php:103
+msgid "Logs"
+msgstr ""
+
+#: includes/Admin/Chrome.php:25
+#: includes/Admin/GuidePage.php:37
+#: includes/Admin/Menu.php:105
+msgid "Troubleshooting"
+msgstr ""
+
+#: includes/Admin/Chrome.php:26
+#: includes/Admin/Menu.php:106
+#: includes/Admin/SettingsPage.php:161
+msgid "Settings"
+msgstr ""
+
+#: includes/Admin/Chrome.php:84
+msgid "need attention"
+msgstr ""
+
+#. translators: %d: number of open alerts
+#: includes/Admin/Chrome.php:91
+#, php-format
+msgid "Alerts: %d open"
+msgid_plural "Alerts: %d open"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: user name
+#: includes/Admin/Chrome.php:95
+#, php-format
+msgid "Your profile: %s"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:24
+#: includes/Rest/DashboardController.php:29
+msgid "The overview could not be loaded."
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:25
+#: includes/Admin/FormsPage.php:20
+#: includes/Admin/InboxPage.php:43
+#: includes/Admin/RecoveryPage.php:19
+msgid "Try again"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:26
+#: includes/Admin/DashboardPage.php:111
+msgid "Refresh"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:27
+msgid "No forms yet"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:28
+msgid "No active form was found. Add a form with a supported form builder, then open Forms and press \"Rescan now\"."
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:29
+#: includes/Admin/DashboardPage.php:115
+msgid "Diagnostic health score"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:30
+msgid "Not enough data yet. Run a test on at least one form to get a score."
+msgstr ""
+
+#. translators: 1: scored forms, 2: active forms
+#: includes/Admin/DashboardPage.php:32
+#, php-format
+msgid "%1$d of %2$d active forms have enough data."
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:33
+msgid "Weakest forms"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:35
+msgid "Excellent"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:36
+msgid "Good"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:37
+#: includes/Admin/DashboardPage.php:45
+msgid "Needs attention"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:40
+#: includes/Admin/FormsPage.php:89
+msgid "Healthy"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:42
+#: includes/Admin/FormsPage.php:91
+#: includes/Admin/FormsPage.php:170
+msgid "Failing"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:43
+msgid "Not tested"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:44
+msgid "Form health"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:46
+msgid "Nothing needs attention right now."
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:47
+#: includes/Admin/FormsPage.php:57
+#: includes/Admin/FormsPage.php:93
+#: includes/Admin/FormsPage.php:260
+msgid "Monitoring"
+msgstr ""
+
+#. translators: 1: running, 2: paused, 3: off
+#: includes/Admin/DashboardPage.php:49
+#, php-format
+msgid "%1$d running, %2$d paused, %3$d off"
+msgstr ""
+
+#. translators: 1: today, 2: last 7 days, 3: last 30 days
+#: includes/Admin/DashboardPage.php:52
+#, php-format
+msgid "%1$d today, %2$d in 7 days, %3$d in 30 days"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:53
+msgid "Capture problems"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:54
+msgid "All received submissions were saved."
+msgstr ""
+
+#. translators: %d: number of entries
+#: includes/Admin/DashboardPage.php:56
+#, php-format
+msgid "%d entries could not be saved yet."
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:57
+msgid "Open recovery"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:58
+msgid "Unsupported form builders"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:59
+msgid "No submissions or notification emails in this period."
+msgstr ""
+
+#. translators: 1: submissions, 2: handed over, 3: failed, 4: missing
+#: includes/Admin/DashboardPage.php:61
+#, php-format
+msgid "%1$d submissions, %2$d notification emails handed to the mail system, %3$d failed, %4$d missing. \"Handed over\" does not prove arrival."
+msgstr ""
+
+#. translators: 1: tests, 2: accepted, 3: confirmed
+#: includes/Admin/DashboardPage.php:63
+#, php-format
+msgid "Mail tests: %1$d sent, %2$d accepted, %3$d confirmed received."
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:66
+#: includes/Admin/FormsPage.php:187
+msgid "Handed over"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:68
+msgid "Missing"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:69
+msgid "Failure reasons:"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:71
+msgid "The report could not be loaded."
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:72
+#: includes/Admin/FormsPage.php:92
+#: includes/Admin/SettingsPage.php:144
+msgid "Recent tests"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:73
+#: includes/Admin/FormsPage.php:109
+msgid "No test has been run yet."
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:74
+msgid "View all forms"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:77
+msgid "The last test failed."
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:78
+msgid "It stopped working after a recent change."
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:79
+msgid "The last test failed; a retest is waiting."
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:80
+msgid "The last test found a problem that needs a look."
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:81
+msgid "Submissions arrived but no notification email was sent for them."
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:82
+msgid "Its last notification email could not be sent."
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:83
+msgid "Monitoring is on, but no test has finished yet."
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:84
+msgid "Monitoring is on, but the last test is too old."
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:87
+#: includes/Admin/FormsPage.php:78
+#: includes/Admin/FormsPage.php:82
+msgid "Passed"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:90
+#: includes/Admin/FormsPage.php:81
+msgid "Could not test"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:92
+#: includes/Admin/FormsPage.php:112
+msgid "real browser"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:93
+#: includes/Admin/FormsPage.php:111
+msgid "basic check"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:109
+msgid "Are your forms working right now? Problems are shown first."
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:117
+#: includes/Diagnostics/HealthScore.php:53
+msgid "Email delivery"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:120
+msgid "Last 7 days"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:120
+msgid "Last 30 days"
+msgstr ""
+
+#: includes/Admin/DashboardPage.php:120
+msgid "Last 90 days"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:17
+msgid "Loading forms…"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:18
+msgid "Forms list updated."
+msgstr ""
+
+#: includes/Admin/FormsPage.php:19
+#: includes/Rest/FormsController.php:179
+msgid "The forms list could not be loaded."
+msgstr ""
+
+#: includes/Admin/FormsPage.php:21
+msgid "No supported forms found yet"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:22
+msgid "Install and activate a supported form builder, create a form, then choose \"Rescan now\"."
+msgstr ""
+
+#: includes/Admin/FormsPage.php:23
+msgid "No forms match your filters"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:24
+#: includes/Admin/InboxPage.php:47
+msgid "Try a different search or clear the filters."
+msgstr ""
+
+#: includes/Admin/FormsPage.php:25
+msgid "Scanning…"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:26
+#: includes/Admin/FormsPage.php:276
+msgid "Rescan now"
+msgstr ""
+
+#. translators: 1: new forms, 2: updated forms, 3: removed forms
+#: includes/Admin/FormsPage.php:28
+#, php-format
+msgid "Scan complete: %1$d new, %2$d updated, %3$d removed."
+msgstr ""
+
+#: includes/Admin/FormsPage.php:29
+msgid "The scan failed. Check the log for details."
+msgstr ""
+
+#. translators: 1: first item, 2: last item, 3: total
+#: includes/Admin/FormsPage.php:31
+#: includes/Admin/InboxPage.php:49
+#, php-format
+msgid "Showing %1$d–%2$d of %3$d"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:34
+msgid "Not detected"
+msgstr ""
+
+#. translators: %d: number of additional locations
+#: includes/Admin/FormsPage.php:36
+#, php-format
+msgid "+%d more"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:38
+msgid "Not tested yet"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:39
+#: includes/Admin/FormsPage.php:96
+#: includes/Admin/SettingsPage.php:60
+msgid "Off"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:40
+#: includes/Admin/FormsPage.php:221
+#: includes/Admin/FormsPage.php:310
+msgid "Active"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:41
+#: includes/Admin/FormsPage.php:311
+msgid "Draft"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:42
+#: includes/Admin/FormsPage.php:312
+msgid "In trash"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:43
+#: includes/Admin/FormsPage.php:313
+msgid "Deleted"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:44
+msgid "Builder plugin is inactive"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:45
+#: includes/Admin/InboxPage.php:87
+msgid "Field"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:46
+#: includes/Admin/SettingsPage.php:266
+msgid "Type"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:47
+msgid "Required"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:48
+msgid "Yes"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:49
+msgid "No"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:50
+msgid "This builder did not report any fields."
+msgstr ""
+
+#: includes/Admin/FormsPage.php:51
+msgid "Form details"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:52
+msgid "sorted ascending"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:53
+msgid "sorted descending"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:54
+#: includes/Admin/FormsPage.php:256
+msgid "ID"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:55
+#: includes/Admin/FormsPage.php:257
+#: includes/Admin/FormsPage.php:301
+#: includes/Admin/InboxPage.php:61
+#: includes/Admin/InboxPage.php:181
+#: includes/Admin/InboxPage.php:230
+msgid "Builder"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:56
+#: includes/Admin/FormsPage.php:106
+#: includes/Admin/FormsPage.php:259
+#: includes/Admin/FormsPage.php:307
+#: includes/Admin/InboxPage.php:64
+#: includes/Admin/InboxPage.php:185
+msgid "Status"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:59
+#: includes/Admin/FormsPage.php:262
+msgid "Last submission"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:60
+#: includes/Admin/FormsPage.php:263
+msgid "Last successful test"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:61
+#: includes/Admin/FormsPage.php:264
+msgid "Health"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:62
+msgid "First seen"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:63
+msgid "Last scanned"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:64
+msgid "Pages"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:65
+msgid "Fields"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:66
+msgid "Changes"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:67
+#: includes/Admin/FormsPage.php:116
+msgid "Test now"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:68
+msgid "Testing…"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:69
+msgid "Form test"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:70
+#: includes/Admin/SettingsPage.php:146
+msgid "The test could not be started."
+msgstr ""
+
+#: includes/Admin/FormsPage.php:71
+msgid "This is a basic check: the page was downloaded from your website and its HTML was inspected. It does NOT test whether the form is visible, whether JavaScript works, or whether sending succeeds."
+msgstr ""
+
+#: includes/Admin/FormsPage.php:73
+msgid "Completed"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:74
+msgid "Duration"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:75
+#: includes/Admin/FormsPage.php:126
+msgid "Result"
+msgstr ""
+
+#. translators: %d: milliseconds
+#: includes/Admin/FormsPage.php:77
+#, php-format
+msgid "%d ms"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:80
+#: includes/Admin/FormsPage.php:90
+msgid "Warnings"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:85
+msgid "Skipped"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:88
+#: includes/Admin/LogsPage.php:31
+msgid "Details"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:94
+msgid "Running"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:95
+msgid "Paused"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:97
+msgid "Every hour"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:98
+msgid "Every 6 hours"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:99
+msgid "Every day"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:100
+msgid "Test schedule"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:101
+msgid "Start monitoring"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:102
+msgid "Pause"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:103
+msgid "Resume"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:104
+msgid "Stop monitoring"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:105
+msgid "Next test"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:107
+msgid "The monitoring change could not be saved."
+msgstr ""
+
+#: includes/Admin/FormsPage.php:108
+msgid "This schedule runs from your own website, so it only runs when your site receives visits (or your server calls wp-cron.php regularly). A reliable cloud scheduler is planned but not available yet."
+msgstr ""
+
+#: includes/Admin/FormsPage.php:110
+msgid "View"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:113
+msgid "Broke after this change"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:114
+#: includes/Admin/FormsPage.php:127
+msgid "Started by"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:115
+msgid "Schedule"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:118
+msgid "Retest pending"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:119
+msgid "Temporary"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:120
+msgid "Confirmed"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:121
+msgid "Retest cancelled"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:123
+msgid "View all history"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:124
+msgid "Test history"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:125
+msgid "← Back"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:131
+msgid "After an update"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:132
+msgid "No test matches these filters."
+msgstr ""
+
+#: includes/Admin/FormsPage.php:133
+msgid "Compare with previous"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:135
+msgid "Got worse"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:136
+msgid "Got better"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:137
+msgid "Some fixed, some broken"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:138
+msgid "Changed"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:139
+msgid "No difference"
+msgstr ""
+
+#. translators: 1: earlier duration in ms, 2: later duration in ms
+#: includes/Admin/FormsPage.php:142
+#, php-format
+msgid "Test duration: %1$d ms before, %2$d ms after."
+msgstr ""
+
+#: includes/Admin/FormsPage.php:143
+msgid "Before:"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:144
+msgid "After:"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:145
+msgid "Screenshot before"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:146
+msgid "Screenshot after"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:147
+msgid "Pages that became slower or faster"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:148
+msgid "Latest vs previous"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:149
+msgid "Latest vs last passing"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:150
+msgid "No check changed between these two tests."
+msgstr ""
+
+#. translators: 1: number of tests, 2: percent passed, 3: average milliseconds
+#: includes/Admin/FormsPage.php:155
+#, php-format
+msgid "%1$d tests, %2$d% passed or passed with warnings, average %3$d ms."
+msgstr ""
+
+#. translators: %d: number of tests
+#: includes/Admin/FormsPage.php:157
+#, php-format
+msgid "Failing for the last %d tests."
+msgstr ""
+
+#. translators: %d: number of tests
+#: includes/Admin/FormsPage.php:159
+#, php-format
+msgid "Healthy for the last %d tests."
+msgstr ""
+
+#. translators: %s: date
+#: includes/Admin/FormsPage.php:161
+#, php-format
+msgid "Last failure: %s."
+msgstr ""
+
+#. translators: 1: first test date, 2: second test date, 3: newly failing, 4: fixed, 5: changed, 6: unchanged
+#: includes/Admin/FormsPage.php:163
+#, php-format
+msgid "Comparing %1$s with %2$s: %3$d newly failing, %4$d fixed, %5$d changed, %6$d unchanged."
+msgstr ""
+
+#: includes/Admin/FormsPage.php:164
+msgid "Email settings"
+msgstr ""
+
+#. translators: 1: ok checks, 2: warnings, 3: problems
+#: includes/Admin/FormsPage.php:167
+#, php-format
+msgid "%1$d fine, %2$d to look at, %3$d problems. Nothing was sent to check this."
+msgstr ""
+
+#: includes/Admin/FormsPage.php:169
+msgid "Working"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:171
+msgid "Emails missing"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:172
+msgid "Email notification is off"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:173
+msgid "Not enough data"
+msgstr ""
+
+#. translators: %d: number of submissions
+#: includes/Admin/FormsPage.php:176
+#, php-format
+msgid "%d recent submissions have no notification email. Spam-flagged submissions may be listed here because the form builder does not email them."
+msgstr ""
+
+#. translators: %d: number of failures
+#: includes/Admin/FormsPage.php:178
+#, php-format
+msgid "The latest notification email failed (%d failures in the last 24 hours)."
+msgstr ""
+
+#: includes/Admin/FormsPage.php:179
+msgid "Alert owner"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:180
+msgid "Nobody (alerts are not assigned automatically)"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:181
+msgid "New alerts of this form are assigned to this person, who is emailed."
+msgstr ""
+
+#: includes/Admin/FormsPage.php:182
+#: includes/Admin/SettingsPage.php:78
+#: includes/Admin/SettingsPage.php:84
+#: includes/Admin/SettingsPage.php:96
+msgid "Saved."
+msgstr ""
+
+#: includes/Admin/FormsPage.php:183
+msgid "Notification emails"
+msgstr ""
+
+#. translators: 1: emails handed over, 2: emails that failed
+#: includes/Admin/FormsPage.php:185
+#, php-format
+msgid "Last 30 days: %1$d handed to the mail system, %2$d failed. \"Handed over\" does not prove the email arrived."
+msgstr ""
+
+#: includes/Admin/FormsPage.php:186
+msgid "No notification email has been recorded for this form yet."
+msgstr ""
+
+#: includes/Admin/FormsPage.php:189
+#: includes/Diagnostics/Categorizer.php:71
+#: includes/Testing/BasicChecker.php:196
+msgid "Spam protection"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:190
+msgid "Set up in the form builder:"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:191
+msgid "Seen on the page at the last test:"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:192
+#: includes/Admin/SettingsPage.php:128
+msgid "none"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:193
+msgid "not tested yet"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:194
+msgid "did not load"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:195
+msgid "Pages and availability"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:196
+msgid "No page has been checked yet. Run a test to see whether visitors can reach the form."
+msgstr ""
+
+#: includes/Admin/FormsPage.php:198
+msgid "Reachable"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:199
+msgid "Redirected"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:200
+msgid "Slow"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:201
+msgid "Not found"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:202
+msgid "Removed"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:203
+msgid "Blocked"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:204
+msgid "Login required"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:205
+msgid "Rate limited"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:206
+msgid "Unavailable"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:207
+msgid "Server error"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:208
+msgid "Refused"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:209
+msgid "Leaves your site"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:210
+msgid "Redirect loop"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:211
+msgid "Timed out"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:212
+msgid "Address not found"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:213
+msgid "Certificate problem"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:214
+msgid "Network problem"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:215
+#: includes/Admin/InboxPage.php:78
+msgid "Unknown"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:216
+msgid "Not checked"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:218
+msgid "Test type"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:219
+msgid "Screenshot"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:220
+msgid "This test was run in a real browser: the page was opened, its JavaScript ran, and the form shown to visitors was inspected. It does NOT send the form or check what happens after sending."
+msgstr ""
+
+#: includes/Admin/FormsPage.php:222
+msgid "Plugin not active"
+msgstr ""
+
+#. translators: %s: version number
+#: includes/Admin/FormsPage.php:224
+#, php-format
+msgid "Version %s"
+msgstr ""
+
+#. translators: %s: list of abilities
+#: includes/Admin/FormsPage.php:226
+#, php-format
+msgid "Can: %s"
+msgstr ""
+
+#. translators: %s: list of abilities
+#: includes/Admin/FormsPage.php:228
+#, php-format
+msgid "Not available: %s"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:229
+msgid "Manual monitoring: not available yet (planned with the custom test builder)."
+msgstr ""
+
+#: includes/Admin/FormsPage.php:230
+msgid "Manual monitoring: possible."
+msgstr ""
+
+#: includes/Admin/FormsPage.php:231
+msgid "Integration planned: yes."
+msgstr ""
+
+#: includes/Admin/FormsPage.php:232
+msgid "Integration planned: no."
+msgstr ""
+
+#: includes/Admin/FormsPage.php:233
+msgid "Premium product"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:234
+msgid "Not supported yet"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:235
+msgid "find forms"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:236
+msgid "read fields"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:237
+msgid "find pages"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:238
+msgid "capture submissions as they are sent"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:239
+msgid "read uploaded files"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:240
+msgid "detect errors"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:241
+msgid "run test submissions"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:242
+msgid "check notification settings"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:243
+msgid "No changes recorded yet."
+msgstr ""
+
+#: includes/Admin/FormsPage.php:244
+msgid "May affect monitoring"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:245
+msgid "Changed in the last 30 days"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:273
+msgid "Every form found in your supported form builders."
+msgstr ""
+
+#: includes/Admin/FormsPage.php:283
+msgid "Form builders"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:285
+msgid "Supported builders"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:289
+msgid "Detected, not supported yet"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:294
+msgid "Forms inventory"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:297
+#: includes/Admin/InboxPage.php:173
+msgid "Search"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:298
+msgid "Form name, ID or page address"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:303
+#: includes/Admin/InboxPage.php:182
+msgid "All builders"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:309
+msgid "Current (not deleted)"
+msgstr ""
+
+#: includes/Admin/FormsPage.php:318
+#: includes/Admin/InboxPage.php:218
+msgid "Clear filters"
+msgstr ""
+
+#: includes/Admin/GuidePage.php:17
+msgid "The guide could not be loaded."
+msgstr ""
+
+#: includes/Admin/GuidePage.php:18
+msgid "Possible causes, most common first"
+msgstr ""
+
+#. translators: 1: steps done, 2: all steps
+#: includes/Admin/GuidePage.php:20
+#, php-format
+msgid "%1$d of %2$d steps done"
+msgstr ""
+
+#: includes/Admin/GuidePage.php:21
+msgid "Reset progress"
+msgstr ""
+
+#: includes/Admin/GuidePage.php:22
+msgid "Your progress could not be saved."
+msgstr ""
+
+#: includes/Admin/GuidePage.php:38
+msgid "Step-by-step checklists for the most common form and email problems."
+msgstr ""
+
+#: includes/Admin/GuidePage.php:44
+msgid "Kind of problem"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:41
+msgid "Submissions updated."
+msgstr ""
+
+#: includes/Admin/InboxPage.php:42
+#: includes/Rest/SubmissionsController.php:151
+msgid "The submissions could not be loaded."
+msgstr ""
+
+#: includes/Admin/InboxPage.php:44
+msgid "No submissions yet"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:45
+msgid "When a visitor sends a form from a supported builder, a copy is stored here."
+msgstr ""
+
+#: includes/Admin/InboxPage.php:46
+msgid "No submissions match your filters"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:53
+#: includes/Admin/InboxPage.php:188
+msgid "Unread"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:54
+#: includes/Admin/InboxPage.php:156
+msgid "Starred"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:55
+#: includes/Admin/InboxPage.php:157
+msgid "Archived"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:56
+msgid "Test"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:57
+msgid "Your role cannot search private details, so the search only matched form names and page addresses."
+msgstr ""
+
+#: includes/Admin/InboxPage.php:58
+msgid "Some values are hidden because your role cannot view private fields."
+msgstr ""
+
+#: includes/Admin/InboxPage.php:59
+msgid "Submission details"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:62
+#: includes/Admin/InboxPage.php:231
+msgid "Submitted"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:63
+msgid "Stored locally"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:66
+msgid "Processing"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:67
+msgid "Cloud sync"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:68
+msgid "Visitor details"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:69
+msgid "IP address"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:70
+msgid "Browser"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:71
+msgid "Submitted values"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:72
+msgid "Attachments"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:73
+msgid "Delivery timeline"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:75
+msgid "Done"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:80
+msgid "Status history"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:81
+msgid "Related log entries"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:82
+msgid "Not stored (sensitive field)"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:83
+msgid "Local only"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:84
+msgid "Captured"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:85
+#: includes/Admin/InboxPage.php:189
+msgid "Read"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:86
+msgid "No values were stored."
+msgstr ""
+
+#: includes/Admin/InboxPage.php:88
+msgid "Mark as read"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:89
+msgid "Mark as unread"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:90
+msgid "Star"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:91
+msgid "Remove star"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:92
+msgid "Archive"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:93
+msgid "Restore from archive"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:95
+msgid "Internal notes"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:96
+msgid "No notes yet. Notes are only visible to your team."
+msgstr ""
+
+#: includes/Admin/InboxPage.php:97
+msgid "Add a note"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:98
+msgid "Add note"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:99
+#: includes/Admin/SettingsPage.php:277
+#: includes/Admin/SettingsPage.php:289
+#: includes/Admin/SettingsPage.php:314
+msgid "Save"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:100
+#: includes/Admin/LogsPage.php:67
+#: includes/Admin/Menu.php:127
+msgid "Cancel"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:101
+msgid "Edit"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:102
+msgid "Delete"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:103
+msgid "Confirm delete"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:104
+msgid "edited"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:105
+msgid "The note could not be saved."
+msgstr ""
+
+#: includes/Admin/InboxPage.php:106
+msgid "Value"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:107
+msgid "Possible duplicate"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:108
+msgid "Duplicate"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:109
+#: includes/Admin/InboxPage.php:117
+msgid "Not a duplicate"
+msgstr ""
+
+#. translators: %d: submission number
+#: includes/Admin/InboxPage.php:111
+#, php-format
+msgid "This looks like a repeat of submission #%d (same email or same answers, sent within a short time). Nothing is deleted automatically."
+msgstr ""
+
+#. translators: %d: submission number
+#: includes/Admin/InboxPage.php:113
+#, php-format
+msgid "Marked as a duplicate of submission #%d."
+msgstr ""
+
+#. translators: %d: submission number
+#: includes/Admin/InboxPage.php:115
+#, php-format
+msgid "Checked: this is not a duplicate of submission #%d."
+msgstr ""
+
+#: includes/Admin/InboxPage.php:116
+msgid "Confirm duplicate"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:118
+msgid "The classification could not be saved."
+msgstr ""
+
+#: includes/Admin/InboxPage.php:119
+msgid "Download"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:120
+msgid "Not stored: file type or size not allowed"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:121
+msgid "Not stored: copy failed"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:122
+msgid "File not available"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:123
+msgid "Choose a .json or .csv file exported by Inquiry Warden. You will see a preview first; nothing is imported until you confirm, and existing submissions are never overwritten."
+msgstr ""
+
+#: includes/Admin/InboxPage.php:124
+msgid "File to import"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:125
+msgid "Preview"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:126
+#: includes/Admin/RecoveryPage.php:30
+msgid "Working…"
+msgstr ""
+
+#. translators: 1: valid rows, 2: duplicate rows, 3: invalid rows
+#: includes/Admin/InboxPage.php:128
+#, php-format
+msgid "Ready to import: %1$d new, %2$d duplicates (skipped), %3$d invalid (skipped)."
+msgstr ""
+
+#. translators: %d: number of rows
+#: includes/Admin/InboxPage.php:130
+#, php-format
+msgid "Import %d submissions"
+msgstr ""
+
+#. translators: 1: inserted, 2: duplicates, 3: failed
+#: includes/Admin/InboxPage.php:132
+#, php-format
+msgid "Import finished: %1$d added, %2$d skipped as duplicates, %3$d failed."
+msgstr ""
+
+#: includes/Admin/InboxPage.php:133
+msgid "The file could not be processed."
+msgstr ""
+
+#: includes/Admin/InboxPage.php:134
+msgid "There is nothing new to import."
+msgstr ""
+
+#: includes/Admin/InboxPage.php:135
+msgid "First problems found"
+msgstr ""
+
+#. translators: 1: row number, 2: reason
+#: includes/Admin/InboxPage.php:137
+#, php-format
+msgid "Row %1$d: %2$s"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:152
+msgid "Submissions from all supported form builders, stored on this site."
+msgstr ""
+
+#: includes/Admin/InboxPage.php:154
+msgid "Show"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:161
+msgid "Import"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:162
+msgid "Export CSV"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:163
+msgid "Export JSON"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:174
+msgid "Name, email, phone, form or page"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:193
+msgid "Duplicates"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:196
+msgid "Possible duplicates"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:197
+msgid "Confirmed duplicates"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:198
+msgid "Marked as not duplicate"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:202
+msgid "From date"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:206
+msgid "To date"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:210
+msgid "Field name"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:214
+msgid "Field contains"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:228
+#: includes/Admin/LogsPage.php:30
+#: includes/Email/ConfigCheck.php:147
+msgid "Message"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:232
+msgid "Flags"
+msgstr ""
+
+#: includes/Admin/InboxPage.php:264
+msgid "Import submissions"
+msgstr ""
+
+#: includes/Admin/LogsPage.php:21
+msgid "The logs could not be loaded."
+msgstr ""
+
+#: includes/Admin/LogsPage.php:22
+msgid "No log entries yet"
+msgstr ""
+
+#: includes/Admin/LogsPage.php:23
+msgid "When the plugin records an error, a warning or a note about a test, an email check or an alert, it appears here."
+msgstr ""
+
+#: includes/Admin/LogsPage.php:24
+msgid "No log entry matches these filters."
+msgstr ""
+
+#: includes/Admin/LogsPage.php:25
+msgid "Time"
+msgstr ""
+
+#: includes/Admin/LogsPage.php:26
+#: includes/Admin/LogsPage.php:34
+msgid "Level"
+msgstr ""
+
+#: includes/Admin/LogsPage.php:27
+#: includes/Admin/LogsPage.php:35
+msgid "Category"
+msgstr ""
+
+#: includes/Admin/LogsPage.php:28
+msgid "Source"
+msgstr ""
+
+#: includes/Admin/LogsPage.php:32
+msgid "Hide details"
+msgstr ""
+
+#: includes/Admin/LogsPage.php:33
+msgid "No further details were recorded."
+msgstr ""
+
+#: includes/Admin/LogsPage.php:39
+msgid "Search message"
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/Admin/LogsPage.php:41
+msgid "Problems by category (last 7 days)"
+msgstr ""
+
+#: includes/Admin/LogsPage.php:42
+msgid "No warnings or errors in the last 7 days."
+msgstr ""
+
+#: includes/Admin/LogsPage.php:54
+msgid "Diagnostic report (Markdown)"
+msgstr ""
+
+#: includes/Admin/LogsPage.php:55
+msgid "Diagnostic report (JSON)"
+msgstr ""
+
+#: includes/Admin/LogsPage.php:57
+msgid "Clear logs"
+msgstr ""
+
+#: includes/Admin/LogsPage.php:58
+msgid "Older than"
+msgstr ""
+
+#: includes/Admin/LogsPage.php:60
+msgid "7 days"
+msgstr ""
+
+#: includes/Admin/LogsPage.php:61
+msgid "30 days"
+msgstr ""
+
+#: includes/Admin/LogsPage.php:62
+msgid "90 days"
+msgstr ""
+
+#: includes/Admin/LogsPage.php:63
+msgid "Everything"
+msgstr ""
+
+#: includes/Admin/LogsPage.php:65
+msgid "Delete these log entries? This cannot be undone."
+msgstr ""
+
+#: includes/Admin/LogsPage.php:66
+msgid "Yes, delete"
+msgstr ""
+
+#. translators: %d: number of rows
+#: includes/Admin/LogsPage.php:69
+#, php-format
+msgid "%d log entries deleted."
+msgstr ""
+
+#. translators: %d: number of entries
+#: includes/Admin/LogsPage.php:75
+#, php-format
+msgid "Entries: %d"
+msgstr ""
+
+#: includes/Admin/LogsPage.php:77
+msgid "Debug"
+msgstr ""
+
+#: includes/Admin/LogsPage.php:80
+msgid "Error"
+msgstr ""
+
+#: includes/Admin/LogsPage.php:98
+msgid "What the plugin recorded. Passwords, tokens and other secrets are never shown."
+msgstr ""
+
+#: includes/Admin/LogsPage.php:102
+msgid "Problems by category"
+msgstr ""
+
+#: includes/Admin/LogsPage.php:104
+msgid "Log entries"
+msgstr ""
+
+#: includes/Admin/Menu.php:124
+msgid "Loading…"
+msgstr ""
+
+#: includes/Admin/Menu.php:129
+msgid "Decrease"
+msgstr ""
+
+#: includes/Admin/Menu.php:129
+msgid "Increase"
+msgstr ""
+
+#: includes/Admin/Menu.php:129
+msgid "Select a date"
+msgstr ""
+
+#: includes/Admin/Menu.php:129
+msgid "Select a time"
+msgstr ""
+
+#: includes/Admin/Menu.php:129
+msgid "Choose a colour"
+msgstr ""
+
+#: includes/Admin/Menu.php:129
+msgid "Previous month"
+msgstr ""
+
+#: includes/Admin/Menu.php:129
+msgid "Next month"
+msgstr ""
+
+#: includes/Admin/Menu.php:129
+msgid "Clear"
+msgstr ""
+
+#: includes/Admin/Menu.php:129
+msgid "Today"
+msgstr ""
+
+#: includes/Admin/Menu.php:129
+msgid "Apply"
+msgstr ""
+
+#: includes/Admin/Menu.php:129
+msgid "Hour"
+msgstr ""
+
+#: includes/Admin/Menu.php:129
+msgid "Minute"
+msgstr ""
+
+#: includes/Admin/Menu.php:129
+msgid "Hex code"
+msgstr ""
+
+#: includes/Admin/Menu.php:132
+msgid "the address did not answer in time"
+msgstr ""
+
+#: includes/Admin/Menu.php:133
+msgid "the address could not be found"
+msgstr ""
+
+#: includes/Admin/Menu.php:134
+msgid "the secure connection (HTTPS certificate) failed"
+msgstr ""
+
+#: includes/Admin/Menu.php:135
+#: includes/Admin/Menu.php:136
+msgid "the address points to a private or local network and is not allowed"
+msgstr ""
+
+#: includes/Admin/Menu.php:137
+msgid "the connection could not be made"
+msgstr ""
+
+#: includes/Admin/Menu.php:138
+msgid "the address redirected instead of answering"
+msgstr ""
+
+#. translators: %s: HTTP status number
+#: includes/Admin/Menu.php:140
+#, php-format
+msgid "the address answered with HTTP %s"
+msgstr ""
+
+#: includes/Admin/ProTeasers.php:32
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/Admin/ProTeasers.php:46
+msgid "Inquiry Warden Pro (separate add-on)"
+msgstr ""
+
+#: includes/Admin/ProTeasers.php:47
+msgid "Everything in this plugin works without it. The separate Pro add-on is not active on this site; it adds scheduled and PDF reports, report branding, webhook events and an API with keys."
+msgstr ""
+
+#: includes/Admin/ProTeasers.php:48
+msgid "Hide this note"
+msgstr ""
+
+#: includes/Admin/RecoveryPage.php:18
+msgid "The recovery list could not be loaded."
+msgstr ""
+
+#: includes/Admin/RecoveryPage.php:20
+msgid "Nothing to recover"
+msgstr ""
+
+#: includes/Admin/RecoveryPage.php:21
+msgid "Every captured submission was saved. If a visitor sent a form while this plugin was not able to capture it (for example it was deactivated, or the form builder did not report it), that data was never received and cannot be recovered here."
+msgstr ""
+
+#: includes/Admin/RecoveryPage.php:23
+msgid "Retrying automatically"
+msgstr ""
+
+#: includes/Admin/RecoveryPage.php:24
+msgid "Source: capture queue (the database save failed)"
+msgstr ""
+
+#. translators: %d: number of attempts
+#: includes/Admin/RecoveryPage.php:26
+#, php-format
+msgid "%d attempts"
+msgstr ""
+
+#: includes/Admin/RecoveryPage.php:27
+msgid "Last error"
+msgstr ""
+
+#: includes/Admin/RecoveryPage.php:29
+msgid "Recover now"
+msgstr ""
+
+#. translators: %d: submission number
+#: includes/Admin/RecoveryPage.php:32
+#, php-format
+msgid "Recovered: stored as submission #%d."
+msgstr ""
+
+#. translators: %d: submission number
+#: includes/Admin/RecoveryPage.php:34
+#, php-format
+msgid "This submission was already stored as #%d. Nothing was duplicated."
+msgstr ""
+
+#: includes/Admin/RecoveryPage.php:35
+msgid "It still could not be stored. The entry is kept so you can try again."
+msgstr ""
+
+#: includes/Admin/RecoveryPage.php:36
+msgid "Discard"
+msgstr ""
+
+#: includes/Admin/RecoveryPage.php:37
+msgid "Yes, discard permanently"
+msgstr ""
+
+#: includes/Admin/RecoveryPage.php:38
+msgid "The entry was discarded."
+msgstr ""
+
+#: includes/Admin/RecoveryPage.php:54
+msgid "Submissions that were received but could not be saved. Values are partly hidden for your safety."
+msgstr ""
+
+#: includes/Admin/RecoveryPage.php:58
+msgid "Entries to recover"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:25
+msgid "Settings saved."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:26
+msgid "The settings could not be saved."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:27
+msgid "The settings could not be loaded."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:28
+msgid "Saving…"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:29
+#: includes/Admin/SettingsPage.php:171
+msgid "Save settings"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:30
+msgid "You have unsaved changes"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:31
+msgid "The changes you made on this tab are not saved yet. If you leave now, they are lost."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:32
+msgid "Keep editing"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:33
+msgid "Discard changes"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:34
+msgid "Save changes"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:35
+msgid "Automatic deletion is off. Submissions are kept until you delete them."
+msgstr ""
+
+#. translators: 1: number of submissions, 2: number of days, 3: oldest date, 4: newest date
+#: includes/Admin/SettingsPage.php:37
+#, php-format
+msgid "%1$d submissions older than %2$d days would be deleted (from %3$s to %4$s)."
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/Admin/SettingsPage.php:39
+#, php-format
+msgid "No submissions are older than %d days."
+msgstr ""
+
+#. translators: %d: number of starred submissions
+#: includes/Admin/SettingsPage.php:41
+#, php-format
+msgid "%d starred submissions older than the limit will be kept."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:42
+msgid "Delete these submissions now"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:43
+msgid "Yes, permanently delete them"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:44
+msgid "Deleting…"
+msgstr ""
+
+#. translators: %d: number of deleted submissions
+#: includes/Admin/SettingsPage.php:46
+#, php-format
+msgid "%d submissions were permanently deleted."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:47
+msgid "The deletion failed. Check the log for details."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:48
+msgid "The preview could not be loaded."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:50
+msgid "Looking up…"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:51
+msgid "The check could not be run."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:53
+msgid "No channel yet. Alerts are sent by email only."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:55
+msgid "Slack-style"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:56
+msgid "Discord"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:57
+msgid "Webhook"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:59
+msgid "On"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:61
+msgid "Send test message"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:62
+msgid "Remove"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:63
+msgid "Remove this channel?"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:64
+msgid "Alerts will no longer be sent to it. You can add it again later."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:65
+msgid "Remove this rule?"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:66
+msgid "Alerts that matched this rule will follow the remaining rules, or go to every channel when none are left."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:67
+msgid "Channel turned on."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:68
+msgid "Channel turned off."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:69
+msgid "Rule turned on."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:70
+msgid "Rule turned off."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:71
+msgid "Turn on"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:72
+msgid "Turn off"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:73
+msgid "The test message was delivered."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:74
+msgid "The test message could not be delivered:"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:75
+msgid "Signing secret (shown only now, copy it): "
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:76
+msgid "Channel added."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:77
+msgid "The channel could not be saved."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:79
+msgid "Nothing unusual found."
+msgstr ""
+
+#. translators: %d: number of findings
+#: includes/Admin/SettingsPage.php:81
+#, php-format
+msgid "%d finding(s). See the Alerts screen."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:82
+msgid "Detection is switched off."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:83
+msgid "The request failed."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:85
+msgid "The status page is public."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:86
+#: includes/Rest/PublicStatusController.php:19
+msgid "The status page is not public."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:87
+#: includes/Admin/SettingsPage.php:99
+msgid "The setting could not be saved."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:88
+msgid "Access saved."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:89
+msgid "Defaults restored."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:90
+msgid "Administrators always have full access."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:91
+msgid "sensitive"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:92
+msgid "(customised)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:93
+msgid "The access could not be saved."
+msgstr ""
+
+#. translators: 1: user, 2: role, 3: added, 4: removed
+#: includes/Admin/SettingsPage.php:95
+#, php-format
+msgid "%1$s changed %2$s: added %3$s; removed %4$s"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:97
+msgid "Form views are being counted."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:98
+msgid "Form views are not counted."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:103
+msgid "Quiet hours are active right now."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:104
+msgid "Quiet hours saved."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:105
+msgid "The quiet hours could not be saved."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:106
+msgid "Escalation settings saved."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:107
+msgid "The escalation settings could not be saved."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:120
+msgid "No rules: every alert goes to every channel."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:121
+msgid "everything"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:122
+msgid "all channels"
+msgstr ""
+
+#. translators: 1: problems, 2: severity, 3: repeat count, 4: channels
+#: includes/Admin/SettingsPage.php:124
+#, php-format
+msgid "Problems: %1$s · from %2$s · after %3$d time(s) · to %4$s"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:125
+msgid "Rule added."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:126
+msgid "The rule could not be saved."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:127
+msgid "Mail plugins found:"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:130
+msgid "Look at"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:131
+msgid "Fine"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:132
+msgid "The mail setup could not be read."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:135
+msgid "Waiting for you to confirm receipt: open the email and click its link."
+msgstr ""
+
+#. translators: %d: minutes
+#: includes/Admin/SettingsPage.php:137
+#, php-format
+msgid "Receipt confirmed (the email arrived and was opened after %d minutes)."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:138
+msgid "No confirmation was received within 7 days."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:139
+msgid "Sending…"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:140
+msgid "WordPress accepted the email for sending."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:141
+msgid "The email could not be sent."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:142
+msgid "Technical message:"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:143
+msgid "Sent through:"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:145
+msgid "No test email has been sent yet."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:147
+msgid "Uploaded files are stored in a protected folder, but your web server serves that folder directly. Files have random names and can only be downloaded through this plugin, but you should block direct access. If your server is nginx, add this rule to the server configuration and reload nginx:"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:162
+msgid "Choose what is stored about visitors and how long submissions are kept."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:172
+msgid "Settings sections"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:173
+msgid "General"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:175
+msgid "Detection"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:177
+msgid "Access"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:179
+msgid "Pro"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:187
+msgid "Visitor privacy"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:189
+msgid "IP address of visitors"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:191
+msgid "Do not store (recommended)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:192
+msgid "Store anonymized (last part removed)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:193
+msgid "Store the full address"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:196
+msgid "Store the visitor browser details"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:197
+msgid "Hide names, emails and phone numbers from team members who are not allowed to see private fields"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:198
+msgid "Passwords and card numbers submitted through forms are never stored."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:202
+msgid "Data retention"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:204
+msgid "Delete submissions older than (days)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:206
+msgid "0 keeps submissions forever. Deletion is permanent and also removes notes and stored files. You are responsible for choosing a period that fits your legal obligations."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:208
+msgid "Always keep starred submissions"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:214
+msgid "Duplicate detection"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:216
+msgid "Treat repeats within this many minutes as possible duplicates"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:218
+msgid "Submissions with the same email or identical answers are only flagged. Nothing is deleted automatically."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:223
+msgid "Form testing"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:224
+msgid "Test all forms after WordPress, plugin or theme updates"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:226
+msgid "Keep test history for (days)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:228
+msgid "0 keeps test history forever. At most 500 tests per form are kept. Old tests and their screenshots are deleted automatically."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:230
+msgid "Test a form again after a scheduled or post-update test fails"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:232
+msgid "Wait before retesting (minutes)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:236
+msgid "Number of retests (1-3)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:238
+msgid "A failure is called temporary if a retest passes, and confirmed if every retest fails."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:240
+msgid "After a change, each active form is tested a few seconds apart. Tests run when your site runs its scheduled tasks."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:245
+msgid "Email me when a form stops working"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:246
+msgid "Also email me when a problem is fixed"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:248
+msgid "Send alert emails to (one address per line, up to 5)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:250
+msgid "Leave empty to use the site administrator address. Alerts are sent once per problem, not every time it is seen."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:255
+msgid "Uninstall"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:256
+msgid "Delete all plugin data when the plugin is deleted"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:263
+msgid "Alert channels"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:264
+msgid "Send alerts and recovery messages to a chat or automation tool as well as email. Paste the incoming-webhook address from that tool. The address is a secret: it is stored encrypted and shown only in part. Messages contain the form name and the problem, never visitor data."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:266
+msgid "Slack-style incoming webhook"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:266
+msgid "Discord webhook"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:266
+msgid "Generic webhook (signed JSON)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:267
+msgid "Name"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:268
+msgid "Webhook address (https://…)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:269
+msgid "Add channel"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:274
+msgid "Automatic issue detection"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:275
+msgid "Every hour the plugin looks for quiet problems that a failed test would not show: far fewer submissions than usual, a much slower page, a form that keeps switching between working and failing, or scheduled tests that stopped. Findings become normal alerts and close by themselves when the problem is gone. Everything is calculated on this website from data it already has."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:276
+msgid "Look for quiet problems automatically"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:277
+msgid "Run check now"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:283
+msgid "Public status page"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:284
+msgid "Off by default. When on, a page with the shortcode below (and a public JSON address) shows whether your forms are working: only the state, the time of the last check and recent incidents. No messages, addresses or submission data are shown."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:285
+msgid "Make the status page public"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:286
+msgid "Title"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:287
+msgid "Show the real form names (otherwise \"Form 1\", \"Form 2\")"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:288
+msgid "Shortcode:"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:288
+msgid "JSON address:"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:296
+msgid "Access control"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:297
+msgid "Choose what each WordPress role may do in Inquiry Warden. Administrators always have full access. Capabilities marked \"sensitive\" give access to private data or change settings."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:298
+msgid "Role"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:299
+msgid "This role may"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:301
+msgid "Save access"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:302
+msgid "Reset to defaults"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:311
+msgid "Conversion tracking"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:312
+msgid "Off by default. When on, pages that contain a monitored form count how often the form is shown, so Analytics can show a conversion rate. Only one number per form and day is stored in your own database. No cookie is set; no IP address, browser details, page address or visitor identifier is stored; nothing is sent to any other service. Visitors whose browser sends Do Not Track or Global Privacy Control are not counted, and robots are ignored."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:313
+msgid "Count form views"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:319
+msgid "Quiet hours"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:320
+msgid "During quiet hours (in your website time zone) minor alerts and recovery messages are held and sent when the quiet time ends. A window that crosses midnight belongs to the day it starts on."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:321
+msgid "Use quiet hours"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:322
+msgid "Starts at"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:323
+msgid "Ends at"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:324
+msgid "Days the quiet time starts on"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:325
+msgid "Critical alerts may break quiet hours"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:326
+msgid "Save quiet hours"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:331
+msgid "Escalation"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:332
+msgid "If a critical alert is not acknowledged in time, more people are told. Acknowledge an alert on the Alerts screen to stop its escalation."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:333
+msgid "Escalate unacknowledged critical alerts"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:334
+msgid "First escalation after (minutes)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:335
+msgid "Second escalation after (minutes)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:336
+msgid "Tell these people (one address per line, up to 5; empty = site administrator)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:337
+msgid "Save escalation"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:342
+msgid "Alert rules"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:343
+msgid "Without rules every alert goes to every channel. Once you add a rule, only enabled rules decide where an alert is sent; an alert that matches no rule is still listed on the Alerts screen but not sent."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:345
+msgid "Rule name"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:346
+msgid "Problems (hold Ctrl to pick several; none = all)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:347
+msgid "Only from this severity up"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:348
+msgid "Only after this many times (1-10)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:349
+msgid "Send to (none = all channels)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:350
+msgid "Add rule"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:355
+msgid "Mail setup"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:360
+msgid "DNS records (SPF, DKIM, DMARC, MX)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:361
+msgid "Looks up the public DNS records of a domain with your server's normal DNS resolver. Only the domain name is looked up, and only when you press the button."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:363
+msgid "Domain"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:366
+msgid "Check DNS records"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:371
+msgid "Email test"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:372
+msgid "Sends one test email from your website to check that it can send email at all. It uses the same mail function as your forms."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:374
+msgid "Send the test to"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:377
+msgid "Send test email"
+msgstr ""
+
+#: includes/Alerts/Alerts.php:73
+msgid "former user"
+msgstr ""
+
+#: includes/Alerts/Alerts.php:93
+msgid "Every recipient must be a valid email address."
+msgstr ""
+
+#: includes/Alerts/Alerts.php:98
+msgid "At most 5 recipients are allowed."
+msgstr ""
+
+#. translators: %s: form name
+#: includes/Alerts/Alerts.php:112
+#, php-format
+msgid "Form \"%s\" is not working"
+msgstr ""
+
+#. translators: %s: form name
+#: includes/Alerts/Alerts.php:112
+msgid "The form failed its automatic test and every retest. Visitors may not be able to use it."
+msgstr ""
+
+#. translators: %s: form name
+#: includes/Alerts/Alerts.php:125
+#, php-format
+msgid "Form \"%s\" is not sending notification emails"
+msgstr ""
+
+#. translators: %s: form name
+#: includes/Alerts/Alerts.php:125
+#, php-format
+msgid "Notification emails of form \"%s\" are failing"
+msgstr ""
+
+#: includes/Alerts/Alerts.php:126
+msgid "Submissions arrived but no notification email was sent for them. Messages may be going unnoticed."
+msgstr ""
+
+#: includes/Alerts/Alerts.php:126
+msgid "The latest notification email could not be handed to the mail system."
+msgstr ""
+
+#. translators: %s: form name
+#: includes/Alerts/Alerts.php:134
+#, php-format
+msgid "A notification email of form \"%s\" failed to send"
+msgstr ""
+
+#. translators: %s: form name
+#: includes/Alerts/Alerts.php:134
+msgid "WordPress could not send the notification email for a new submission."
+msgstr ""
+
+#: includes/Alerts/Alerts.php:173
+#: includes/Alerts/Alerts.php:212
+#: includes/Recovery/Suggestions.php:105
+#: includes/Rest/AlertsController.php:68
+#: includes/Rest/DiagnosticsController.php:149
+#: includes/Rest/RecoveryActionsController.php:24
+msgid "Alert not found."
+msgstr ""
+
+#: includes/Alerts/Alerts.php:176
+#: includes/Alerts/Alerts.php:215
+msgid "This alert is already resolved."
+msgstr ""
+
+#: includes/Alerts/Alerts.php:179
+#: includes/Alerts/Owners.php:28
+msgid "Choose a user who is allowed to view monitoring."
+msgstr ""
+
+#: includes/Alerts/Alerts.php:190
+msgid "Unassigned"
+msgstr ""
+
+#. translators: %s: user
+#: includes/Alerts/Alerts.php:190
+#, php-format
+msgid "Assigned to %s"
+msgstr ""
+
+#. translators: %s: alert title
+#: includes/Alerts/Alerts.php:201
+#, php-format
+msgid "Alert assigned to you: %s"
+msgstr ""
+
+#. translators: %s: link
+#: includes/Alerts/Alerts.php:202
+#: includes/Alerts/Channels/Email.php:23
+#: includes/Alerts/Channels/Email.php:44
+#: includes/Alerts/Escalation.php:125
+#, php-format
+msgid "Open Inquiry Warden: %s"
+msgstr ""
+
+#. translators: %d: seconds
+#: includes/Alerts/Alerts.php:261
+#: includes/Alerts/Alerts.php:289
+#, php-format
+msgid "Problem over after %d seconds"
+msgstr ""
+
+#. translators: %s: time
+#: includes/Alerts/Alerts.php:290
+#: includes/Alerts/Alerts.php:394
+#, php-format
+msgid "Held for quiet hours until %s UTC"
+msgstr ""
+
+#: includes/Alerts/Alerts.php:320
+msgid "The same problem was seen again."
+msgstr ""
+
+#: includes/Alerts/Alerts.php:484
+#: includes/Diagnostics/Report.php:278
+#: includes/Logging/Viewer.php:207
+msgid "You are not allowed to download this."
+msgstr ""
+
+#. translators: 1: hours, 2: minutes
+#: includes/Alerts/Channels/Email.php:20
+#, php-format
+msgid "%1$d hours %2$d minutes"
+msgstr ""
+
+#. translators: %d: minutes
+#: includes/Alerts/Channels/Email.php:20
+#, php-format
+msgid "%d minutes"
+msgstr ""
+
+#. translators: %s: form name
+#: includes/Alerts/Channels/Email.php:21
+#, php-format
+msgid "Form \"%s\" is working again"
+msgstr ""
+
+#. translators: 1: earlier problem, 2: duration
+#: includes/Alerts/Channels/Email.php:22
+#, php-format
+msgid "The problem \"%1$s\" is over. It lasted about %2$s."
+msgstr ""
+
+#. translators: %s: UTC time
+#: includes/Alerts/Channels/Email.php:43
+#, php-format
+msgid "First seen: %s UTC"
+msgstr ""
+
+#: includes/Alerts/Channels/Registry.php:94
+msgid "Enter a valid https:// address."
+msgstr ""
+
+#: includes/Alerts/Channels/Registry.php:98
+msgid "Enter a valid https:// address without a user name or password."
+msgstr ""
+
+#: includes/Alerts/Channels/Registry.php:106
+msgid "This address points to a private or local network and is not allowed. Use the public address of the service."
+msgstr ""
+
+#: includes/Alerts/Channels/Registry.php:115
+msgid "Secure storage is unavailable on this server (libsodium missing), so channels cannot be saved."
+msgstr ""
+
+#: includes/Alerts/Channels/Registry.php:118
+msgid "Unknown channel type."
+msgstr ""
+
+#: includes/Alerts/Channels/Registry.php:122
+msgid "Give the channel a name of up to 60 characters."
+msgstr ""
+
+#: includes/Alerts/Channels/Registry.php:130
+msgid "At most 5 channels are allowed."
+msgstr ""
+
+#. translators: 1: form name, 2: earlier problem
+#: includes/Alerts/Channels/Webhook.php:101
+#, php-format
+msgid "✅ Form \"%1$s\" is working again. (%2$s) %3$s"
+msgstr ""
+
+#: includes/Alerts/Escalation.php:66
+msgid "Level 1 must be 5-1440 minutes and level 2 must be 10-2880 minutes."
+msgstr ""
+
+#: includes/Alerts/Escalation.php:69
+msgid "Level 2 must be later than level 1."
+msgstr ""
+
+#. translators: 1: level, 2: minutes
+#: includes/Alerts/Escalation.php:106
+#, php-format
+msgid "Level %1$d after %2$d minutes without acknowledgement"
+msgstr ""
+
+#. translators: 1: level, 2: alert title
+#: includes/Alerts/Escalation.php:122
+#, php-format
+msgid "ESCALATION %1$d: %2$s"
+msgstr ""
+
+#. translators: %d: minutes
+#: includes/Alerts/Escalation.php:123
+#, php-format
+msgid "This alert has been open for %d minutes and nobody has acknowledged it."
+msgstr ""
+
+#. translators: %s: user
+#: includes/Alerts/Escalation.php:124
+#, php-format
+msgid "Assigned to: %s"
+msgstr ""
+
+#. translators: %d: minutes
+#: includes/Alerts/Escalation.php:143
+#, php-format
+msgid "Open for %d minutes without acknowledgement. "
+msgstr ""
+
+#: includes/Alerts/Quiet.php:49
+msgid "Use times like 22:00 and 07:00."
+msgstr ""
+
+#: includes/Alerts/Quiet.php:52
+msgid "Start and end must be different."
+msgstr ""
+
+#: includes/Alerts/Quiet.php:56
+msgid "Choose at least one day (0 = Sunday ... 6 = Saturday)."
+msgstr ""
+
+#: includes/Alerts/Rules.php:101
+msgid "Give the rule a name of up to 60 characters."
+msgstr ""
+
+#: includes/Alerts/Rules.php:105
+msgid "Unknown problem type."
+msgstr ""
+
+#: includes/Alerts/Rules.php:111
+msgid "One of the selected forms does not exist."
+msgstr ""
+
+#: includes/Alerts/Rules.php:116
+msgid "Unknown severity."
+msgstr ""
+
+#: includes/Alerts/Rules.php:120
+msgid "The repeat count must be between 1 and 10."
+msgstr ""
+
+#: includes/Alerts/Rules.php:125
+msgid "One of the selected channels does not exist."
+msgstr ""
+
+#: includes/Alerts/Rules.php:129
+msgid "At most 20 rules are allowed."
+msgstr ""
+
+#: includes/Analytics/Conversion.php:83
+#: includes/Analytics/Email.php:91
+#: includes/Analytics/Email.php:127
+#: includes/Analytics/Failures.php:70
+#: includes/Analytics/Performance.php:110
+#: includes/Analytics/Submissions.php:60
+msgid "Deleted form"
+msgstr ""
+
+#: includes/Analytics/Performance.php:41
+msgid "Page response (server)"
+msgstr ""
+
+#: includes/Analytics/Performance.php:42
+msgid "Page load (real browser)"
+msgstr ""
+
+#: includes/Analytics/Performance.php:43
+msgid "Form request (background)"
+msgstr ""
+
+#: includes/Cloud/Connection.php:81
+#: includes/Cloud/Connection.php:115
+msgid "You must explicitly agree before connecting to the cloud service."
+msgstr ""
+
+#: includes/Cloud/Connection.php:84
+msgid "Secure storage is unavailable on this server (libsodium missing)."
+msgstr ""
+
+#: includes/Cloud/Connection.php:88
+#: includes/Cloud/Connection.php:119
+msgid "The service address must be a valid https URL."
+msgstr ""
+
+#: includes/Cloud/Connection.php:91
+msgid "Invalid token received."
+msgstr ""
+
+#: includes/Cloud/Connection.php:139
+msgid "Could not reach the service."
+msgstr ""
+
+#: includes/Cloud/Connection.php:145
+msgid "The service rejected the pairing code."
+msgstr ""
+
+#: includes/Cloud/Connection.php:154
+msgid "Not connected."
+msgstr ""
+
+#: includes/Cloud/Connection.php:157
+msgid "Invalid token."
+msgstr ""
+
+#: includes/Cloud/RequestAuth.php:17
+msgid "Signature check failed."
+msgstr ""
+
+#. translators: %s: how long before the failure
+#: includes/Conflicts/Detector.php:93
+#, php-format
+msgid "It happened %s before the first failure."
+msgstr ""
+
+#. translators: %s: failure category
+#: includes/Conflicts/Detector.php:96
+#, php-format
+msgid "The failure is of the kind \"%s\", which plugin changes often cause."
+msgstr ""
+
+#: includes/Conflicts/Detector.php:99
+msgid "The page itself stopped answering properly, which WordPress or theme changes often cause."
+msgstr ""
+
+#: includes/Conflicts/Detector.php:102
+msgid "Switching a plugin off can remove something the form needs."
+msgstr ""
+
+#: includes/Conflicts/Detector.php:105
+msgid "Other forms started failing at the same time, so a site-wide change is likely."
+msgstr ""
+
+#. translators: %d: minutes
+#: includes/Conflicts/Detector.php:142
+#, php-format
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: hours
+#: includes/Conflicts/Detector.php:145
+#, php-format
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Conflicts/Journal.php:116
+#: includes/Monitoring/PostUpdate.php:109
+msgid "WordPress updated"
+msgstr ""
+
+#: includes/Conflicts/Journal.php:117
+#: includes/Monitoring/PostUpdate.php:110
+msgid "Plugin updated"
+msgstr ""
+
+#: includes/Conflicts/Journal.php:118
+#: includes/Monitoring/PostUpdate.php:111
+msgid "Plugin installed"
+msgstr ""
+
+#: includes/Conflicts/Journal.php:119
+#: includes/Monitoring/PostUpdate.php:112
+msgid "Plugin activated"
+msgstr ""
+
+#: includes/Conflicts/Journal.php:120
+#: includes/Monitoring/PostUpdate.php:113
+msgid "Plugin deactivated"
+msgstr ""
+
+#: includes/Conflicts/Journal.php:121
+#: includes/Monitoring/PostUpdate.php:114
+msgid "Theme updated"
+msgstr ""
+
+#: includes/Conflicts/Journal.php:122
+#: includes/Monitoring/PostUpdate.php:115
+msgid "Theme installed"
+msgstr ""
+
+#: includes/Conflicts/Journal.php:123
+#: includes/Monitoring/PostUpdate.php:116
+msgid "Theme switched"
+msgstr ""
+
+#: includes/Conflicts/Journal.php:124
+#: includes/Monitoring/PostUpdate.php:118
+msgid "Change"
+msgstr ""
+
+#. translators: 1: submissions in the last 24 hours, 2: usual per day
+#: includes/Detection/Issues.php:123
+#, php-format
+msgid "%1$d submissions in the last 24 hours, usually about %2$s per day. The form may be broken even though its tests pass."
+msgstr ""
+
+#: includes/Detection/Issues.php:140
+msgid "The page has become much slower"
+msgstr ""
+
+#. translators: 1: recent average ms, 2: usual average ms
+#: includes/Detection/Issues.php:141
+#, php-format
+msgid "The page answered in %1$d ms on average in the last 24 hours, usually about %2$d ms."
+msgstr ""
+
+#: includes/Detection/Issues.php:162
+msgid "The form keeps switching between working and failing"
+msgstr ""
+
+#. translators: 1: changes, 2: tests
+#: includes/Detection/Issues.php:163
+#, php-format
+msgid "It changed between passing and failing %1$d times in %2$d tests in the last 24 hours. An unstable server, a cache or a plugin conflict is likely."
+msgstr ""
+
+#: includes/Detection/Issues.php:175
+msgid "Monitored form has no page to test"
+msgstr ""
+
+#: includes/Detection/Issues.php:176
+msgid "Scheduled tests cannot run because no page with this form was found. The page may have been deleted, unpublished or the form removed from it. Add the form to a page and rescan, or stop monitoring."
+msgstr ""
+
+#: includes/Detection/Issues.php:187
+msgid "Scheduled tests have stopped"
+msgstr ""
+
+#: includes/Detection/Issues.php:188
+msgid "No scheduled test ran in the last 2 days, although tests ran regularly before. WordPress scheduled tasks (WP-Cron) may be blocked or the site gets too few visits."
+msgstr ""
+
+#: includes/Diagnostics/Categorizer.php:51
+msgid "Page availability"
+msgstr ""
+
+#: includes/Diagnostics/Categorizer.php:52
+msgid "The page with the form could not be reached, answered with an error or was too slow."
+msgstr ""
+
+#: includes/Diagnostics/Categorizer.php:55
+msgid "Form display"
+msgstr ""
+
+#: includes/Diagnostics/Categorizer.php:56
+msgid "The form, a field or the submit button is missing or does not show."
+msgstr ""
+
+#: includes/Diagnostics/Categorizer.php:59
+msgid "JavaScript"
+msgstr ""
+
+#: includes/Diagnostics/Categorizer.php:60
+msgid "A script on the page failed, which can stop the form from working."
+msgstr ""
+
+#: includes/Diagnostics/Categorizer.php:63
+msgid "Form sending (AJAX/REST)"
+msgstr ""
+
+#: includes/Diagnostics/Categorizer.php:64
+msgid "The request that sends the form to the website failed or was blocked."
+msgstr ""
+
+#: includes/Diagnostics/Categorizer.php:67
+msgid "Validation"
+msgstr ""
+
+#: includes/Diagnostics/Categorizer.php:68
+msgid "The form refused the data (a required or invalid field)."
+msgstr ""
+
+#: includes/Diagnostics/Categorizer.php:72
+msgid "A captcha or anti-spam check blocked or broke the form."
+msgstr ""
+
+#: includes/Diagnostics/Categorizer.php:75
+msgid "Email sending"
+msgstr ""
+
+#: includes/Diagnostics/Categorizer.php:76
+msgid "WordPress could not send, or nobody received, the notification email."
+msgstr ""
+
+#: includes/Diagnostics/Categorizer.php:79
+msgid "Mail server (SMTP)"
+msgstr ""
+
+#: includes/Diagnostics/Categorizer.php:80
+msgid "The mail server refused the login or the message, or could not be reached."
+msgstr ""
+
+#: includes/Diagnostics/Categorizer.php:83
+msgid "Domain / DNS"
+msgstr ""
+
+#: includes/Diagnostics/Categorizer.php:84
+msgid "A domain name did not resolve or its email records (SPF, DKIM, DMARC) are missing or wrong."
+msgstr ""
+
+#: includes/Diagnostics/Categorizer.php:87
+msgid "Cloud connection"
+msgstr ""
+
+#: includes/Diagnostics/Categorizer.php:88
+msgid "The connection to the optional cloud service failed."
+msgstr ""
+
+#: includes/Diagnostics/Categorizer.php:91
+msgid "Plugin / integration"
+msgstr ""
+
+#: includes/Diagnostics/Categorizer.php:92
+msgid "Something inside the plugin or a form-builder integration, not matching a more specific category."
+msgstr ""
+
+#: includes/Diagnostics/Guide.php:100
+#: includes/Rest/DiagnosticsController.php:127
+msgid "Guide not found."
+msgstr ""
+
+#: includes/Diagnostics/Guide.php:103
+msgid "The progress list is invalid."
+msgstr ""
+
+#: includes/Diagnostics/HealthScore.php:33
+#: includes/Diagnostics/Report.php:222
+#: includes/Diagnostics/Report.php:230
+msgid "Latest test"
+msgstr ""
+
+#: includes/Diagnostics/HealthScore.php:34
+msgid "The latest test passed."
+msgstr ""
+
+#: includes/Diagnostics/HealthScore.php:34
+msgid "The latest test passed with warnings."
+msgstr ""
+
+#: includes/Diagnostics/HealthScore.php:34
+msgid "The latest test failed."
+msgstr ""
+
+#. translators: 1: passed tests, 2: all tests
+#: includes/Diagnostics/HealthScore.php:42
+msgid "Reliability (14 days)"
+msgstr ""
+
+#. translators: 1: passed tests, 2: all tests
+#: includes/Diagnostics/HealthScore.php:42
+#, php-format
+msgid "%1$d of %2$d tests in the last 14 days passed."
+msgstr ""
+
+#: includes/Diagnostics/HealthScore.php:48
+msgid "Notification emails are being sent."
+msgstr ""
+
+#: includes/Diagnostics/HealthScore.php:49
+msgid "Some submissions have no notification email."
+msgstr ""
+
+#: includes/Diagnostics/HealthScore.php:50
+msgid "Notification emails are failing."
+msgstr ""
+
+#: includes/Diagnostics/HealthScore.php:51
+msgid "Notification email is switched off in the form."
+msgstr ""
+
+#: includes/Diagnostics/HealthScore.php:58
+msgid "No open alerts."
+msgstr ""
+
+#. translators: %d: number of open alerts
+#: includes/Diagnostics/HealthScore.php:61
+#, php-format
+msgid "%d open alert, including a critical one."
+msgid_plural "%d open alerts, including a critical one."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of open alerts
+#: includes/Diagnostics/HealthScore.php:64
+#, php-format
+msgid "%d open alert."
+msgid_plural "%d open alerts."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Diagnostics/HealthScore.php:70
+msgid "Test freshness"
+msgstr ""
+
+#: includes/Diagnostics/HealthScore.php:71
+msgid "Tested within the last 2 days."
+msgstr ""
+
+#: includes/Diagnostics/HealthScore.php:71
+msgid "Last tested more than 2 days ago."
+msgstr ""
+
+#: includes/Diagnostics/HealthScore.php:71
+msgid "Last tested more than 7 days ago."
+msgstr ""
+
+#: includes/Diagnostics/Report.php:42
+#: includes/Email/ConfigCheck.php:23
+#: includes/Monitoring/Scheduler.php:81
+#: includes/Rest/AlertsController.php:169
+#: includes/Rest/AnalyticsController.php:107
+#: includes/Rest/AnalyticsController.php:116
+#: includes/Rest/AnalyticsController.php:125
+#: includes/Rest/AnalyticsController.php:134
+#: includes/Rest/AnalyticsController.php:143
+#: includes/Rest/ConflictsController.php:21
+#: includes/Rest/DiagnosticsController.php:100
+#: includes/Rest/DiagnosticsController.php:111
+#: includes/Rest/EmailController.php:114
+#: includes/Rest/EmailController.php:122
+#: includes/Rest/FormsController.php:114
+#: includes/Rest/FormsController.php:195
+#: includes/Rest/MonitoringController.php:45
+#: includes/Rest/TestsController.php:90
+#: includes/Rest/TestsController.php:130
+#: includes/Rest/TestsController.php:139
+#: includes/Rest/TestsController.php:148
+#: includes/Rest/TestsController.php:157
+#: includes/Testing/Runner.php:24
+msgid "Form not found."
+msgstr ""
+
+#: includes/Diagnostics/Report.php:195
+msgid "Inquiry Warden diagnostic report"
+msgstr ""
+
+#: includes/Diagnostics/Report.php:197
+msgid "whole site"
+msgstr ""
+
+#: includes/Diagnostics/Report.php:197
+msgid "one form"
+msgstr ""
+
+#: includes/Diagnostics/Report.php:199
+msgid "Environment"
+msgstr ""
+
+#: includes/Diagnostics/Report.php:205
+msgid "Site health score"
+msgstr ""
+
+#. translators: %s: form name
+#: includes/Diagnostics/Report.php:210
+#, php-format
+msgid "Form: %s"
+msgstr ""
+
+#: includes/Diagnostics/Report.php:212
+msgid "Health score"
+msgstr ""
+
+#: includes/Diagnostics/Report.php:212
+msgid "not enough data"
+msgstr ""
+
+#: includes/Diagnostics/Report.php:230
+msgid "none yet"
+msgstr ""
+
+#: includes/Diagnostics/Report.php:240
+msgid "Problems in the last 7 days"
+msgstr ""
+
+#: includes/Diagnostics/Report.php:251
+msgid "Recent warnings and errors"
+msgstr ""
+
+#: includes/Diagnostics/Report.php:284
+msgid "Unknown format."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:36
+msgid "The site is in maintenance or \"coming soon\" mode"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:37
+msgid "Turn off maintenance or coming-soon mode (plugin setting or a .maintenance file in the WordPress folder)."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:37
+msgid "Open the page in a private window to see what visitors see."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:43
+msgid "The page was deleted, unpublished or its address changed"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:44
+msgid "Check the page is published and the address in the form location is still right."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:44
+msgid "Open Settings > Permalinks and press Save to refresh the address rules."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:44
+msgid "Add a redirect if the page moved."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:51
+msgid "The website itself is failing (a server or PHP error)"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:52
+msgid "Look at the PHP error log of your hosting for the exact error."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:52
+msgid "Deactivate the plugin or theme you updated most recently and test again."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:52
+msgid "Ask your host whether memory or CPU limits were reached."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:59
+msgid "The page is too slow for the checker"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:60
+msgid "Turn on page caching (a caching plugin or your host's cache)."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:60
+msgid "Check for heavy plugins and large images on that page."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:60
+msgid "Ask your host if the server is overloaded."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:67
+msgid "The secure connection (HTTPS certificate) has a problem"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:68
+msgid "Check the certificate has not expired and covers this exact domain name."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:68
+msgid "Make the site address in Settings > General use https."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:75
+msgid "A firewall or security plugin is blocking the checker"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:76
+msgid "Allow the address of your own server (or the checker) in the firewall or security plugin."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:76
+msgid "Check the logs of the security plugin for blocked requests from this site."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:82
+msgid "The page needs a login or a password"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:83
+msgid "Make the page public, or exclude it from monitoring."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:91
+msgid "The form was removed from the page, or its shortcode or block is broken"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:92
+msgid "Open the page in the editor and check the form shortcode or block is still there."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:92
+msgid "Check the form still exists in your form plugin and its ID did not change."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:99
+msgid "An old cached copy of the page is being served"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:100
+msgid "Clear the page cache (your caching plugin and your host's cache)."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:100
+msgid "Exclude the form page from caching if the problem returns."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:106
+msgid "A field or the submit button was changed or removed in the form"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:107
+msgid "Open the form in its editor and compare it with the last known good version (see Form Changes)."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:107
+msgid "Restore the missing field or button."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:112
+msgid "The theme or custom CSS hides the form"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:113
+msgid "Check for custom CSS that hides forms or buttons."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:113
+msgid "Preview the page with a default theme to compare."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:121
+msgid "A speed plugin is combining or delaying scripts and breaks the form"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:122
+msgid "In the speed plugin, exclude the form plugin's scripts and jQuery from minify, combine and delay/defer."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:122
+msgid "Clear the cache and test again."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:128
+msgid "jQuery is missing or loaded twice"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:129
+msgid "Make sure only one copy of jQuery is loaded and it loads before the form scripts."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:129
+msgid "Check the theme did not remove WordPress's own jQuery."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:135
+msgid "Another plugin's script conflicts with the form"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:136
+msgid "Deactivate other plugins one at a time and test the form after each."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:136
+msgid "Look at the browser console (F12) on the form page for the file name in the error."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:141
+msgid "A theme script has an error"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:142
+msgid "Switch temporarily to a default theme and test again."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:151
+msgid "A security plugin or firewall blocks the form's request"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:152
+msgid "Allow admin-ajax.php and /wp-json/ in your firewall and security plugin."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:152
+msgid "Check the security plugin's log for blocked requests."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:158
+msgid "The WordPress REST API is disabled or not reachable"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:159
+msgid "Check that no plugin disables the REST API."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:159
+msgid "Open /wp-json/ on your site; it should show data, not an error."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:166
+msgid "A cached page contains an expired security token"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:167
+msgid "Exclude the form page from page caching, or shorten the cache lifetime to under 12 hours."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:167
+msgid "Clear the cache."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:173
+msgid "Permalinks are set to \"Plain\", which can break the REST API"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:174
+msgid "Open Settings > Permalinks, choose \"Post name\" and save."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:182
+msgid "A field became required or its rules changed"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:183
+msgid "Check the form field settings for newly required fields."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:183
+msgid "Check the test uses valid sample data for every required field."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:189
+msgid "A field format rule (email, phone, number) rejects the test data"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:190
+msgid "Compare the field rules with the sample data used by the test."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:195
+msgid "A custom validation add-on or code snippet rejects the submission"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:196
+msgid "Look for add-ons or code that change validation (for example a \"validate\" filter in your theme)."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:204
+msgid "The captcha keys are wrong, or the domain is not registered with the captcha service"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:205
+msgid "Enter the site key and secret again and make sure this domain is registered."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:212
+msgid "The captcha script does not load (blocked, delayed or removed)"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:213
+msgid "Exclude the captcha script from delay/defer and from cookie or privacy blockers."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:219
+msgid "The captcha blocks automated tests by design"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:220
+msgid "Use the captcha provider's test keys on a staging copy, or accept that this form cannot be fully tested automatically."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:229
+msgid "WordPress sends mail without a proper mail service (no SMTP plugin)"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:230
+msgid "Install an SMTP or email-service plugin and connect it to a real mailbox or mail provider."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:230
+msgid "Send a test email from Settings > Email test."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:236
+msgid "The SMTP plugin is installed but its settings are wrong"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:237
+msgid "Open the SMTP plugin settings and re-check host, port, encryption, username and password."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:237
+msgid "Use its own \"send test email\" button."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:243
+msgid "The sender address is not allowed to send for your domain"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:244
+msgid "Use a \"From\" address on your own domain."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:244
+msgid "Set up SPF, DKIM and DMARC records (see Settings > DNS check)."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:250
+msgid "The email was sent but landed in spam or was dropped"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:251
+msgid "Check the spam folder of the recipient."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:251
+msgid "Add the sender to the recipient's allow list and fix SPF/DKIM/DMARC."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:257
+msgid "The recipient address in the form's mail settings is wrong"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:258
+msgid "Open the form's mail settings and check the \"To\" address."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:266
+msgid "The SMTP username or password is wrong or was changed"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:267
+msgid "Re-enter the SMTP username and password (many providers need an app password)."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:267
+msgid "Check the mailbox was not locked or the password reset."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:273
+msgid "The port or encryption setting does not match the mail server"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:274
+msgid "Try port 587 with TLS, or 465 with SSL, as your provider documents."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:274
+msgid "Ask your host whether outgoing mail ports are blocked."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:280
+msgid "The mail provider's sending limit was reached"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:281
+msgid "Check the provider dashboard for limits and blocked messages."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:281
+msgid "Wait for the limit to reset or upgrade the plan."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:287
+msgid "The provider requires an app password or OAuth sign-in"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:288
+msgid "Create an app password in the mail account security settings, or use the provider's API plugin."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:296
+msgid "The SPF record is missing or does not include your mail service"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:297
+msgid "Add or fix the SPF TXT record so it lists your mail provider."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:303
+msgid "The DKIM record is missing or wrong"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:304
+msgid "Publish the DKIM key your mail provider gives you as a TXT record."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:310
+msgid "There is no DMARC policy"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:311
+msgid "Add a DMARC TXT record (start with a \"none\" policy and a report address)."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:317
+msgid "The domain name does not resolve"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:318
+msgid "Check the domain is registered, not expired, and its name servers are correct."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:318
+msgid "DNS changes can take up to 48 hours to spread."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:326
+msgid "The connection to the cloud service expired or was revoked"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:327
+msgid "Disconnect and connect the site again in Settings."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:333
+msgid "This server cannot reach the cloud service (network or firewall)"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:334
+msgid "Allow outgoing HTTPS requests from this server."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:334
+msgid "Check your host does not block outgoing connections."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:340
+msgid "The server clock is wrong"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:341
+msgid "Make sure the server time is correct (time sync / NTP)."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:349
+msgid "A recent plugin, theme or WordPress update changed behaviour"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:350
+msgid "Check which plugins or themes were updated recently and roll back the likely one on a copy of the site."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:356
+msgid "A file or folder is not writable"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:357
+msgid "Check the uploads and plugin folders are writable by the web server."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:363
+msgid "A database problem"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:364
+msgid "Check the database is reachable and has free space; ask your host to repair tables if needed."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:369
+msgid "Another plugin conflicts with this one"
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:370
+msgid "Deactivate other plugins one at a time to find the conflict."
+msgstr ""
+
+#. translators: %s: plugin name
+#: includes/Diagnostics/RootCause.php:379
+#, php-format
+msgid "A caching plugin is active (%s)."
+msgstr ""
+
+#. translators: %s: plugin name
+#: includes/Diagnostics/RootCause.php:380
+#, php-format
+msgid "A speed or script-optimising plugin is active (%s)."
+msgstr ""
+
+#. translators: %s: plugin name
+#: includes/Diagnostics/RootCause.php:381
+#, php-format
+msgid "A security or firewall plugin is active (%s)."
+msgstr ""
+
+#. translators: %s: plugin name
+#: includes/Diagnostics/RootCause.php:382
+#, php-format
+msgid "A maintenance-mode plugin is active (%s)."
+msgstr ""
+
+#. translators: %s: plugin name
+#: includes/Diagnostics/RootCause.php:383
+#, php-format
+msgid "A captcha plugin is active (%s)."
+msgstr ""
+
+#. translators: %s: plugin name
+#: includes/Diagnostics/RootCause.php:384
+#, php-format
+msgid "A mail plugin is active (%s)."
+msgstr ""
+
+#. translators: %s: plugin name
+#: includes/Diagnostics/RootCause.php:385
+msgid "No caching plugin was found."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:386
+msgid "No SMTP or mail-service plugin was found."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:387
+msgid "The site address does not use https."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:388
+msgid "Permalinks are set to \"Plain\"."
+msgstr ""
+
+#: includes/Diagnostics/RootCause.php:389
+msgid "WP_DEBUG is on, so PHP errors may be visible."
+msgstr ""
+
+#. translators: %s: a word from the error message
+#: includes/Diagnostics/RootCause.php:415
+#, php-format
+msgid "The problem text mentions \"%s\"."
+msgstr ""
+
+#. translators: 1: old name, 2: new name
+#: includes/Discovery/ChangeDetector.php:165
+#, php-format
+msgid "Form renamed from \"%1$s\" to \"%2$s\"."
+msgstr ""
+
+#: includes/Discovery/ChangeDetector.php:167
+msgid "Form moved to the trash."
+msgstr ""
+
+#: includes/Discovery/ChangeDetector.php:169
+msgid "Form restored."
+msgstr ""
+
+#: includes/Discovery/ChangeDetector.php:171
+msgid "Form was deleted in the form builder."
+msgstr ""
+
+#. translators: 1: old status, 2: new status
+#: includes/Discovery/ChangeDetector.php:174
+#, php-format
+msgid "Form status changed from %1$s to %2$s."
+msgstr ""
+
+#. translators: 1: field key, 2: field type
+#: includes/Discovery/ChangeDetector.php:177
+#, php-format
+msgid "Field \"%1$s\" (%2$s) was added."
+msgstr ""
+
+#. translators: 1: field key, 2: field type
+#: includes/Discovery/ChangeDetector.php:180
+#, php-format
+msgid "Field \"%1$s\" (%2$s) was removed."
+msgstr ""
+
+#. translators: 1: field key, 2: old type, 3: new type
+#: includes/Discovery/ChangeDetector.php:183
+#, php-format
+msgid "Field \"%1$s\" changed type from %2$s to %3$s."
+msgstr ""
+
+#. translators: 1: field key, 2: yes/no old, 3: yes/no new
+#: includes/Discovery/ChangeDetector.php:186
+#, php-format
+msgid "Field \"%1$s\" required changed from %2$s to %3$s."
+msgstr ""
+
+#: includes/Discovery/ChangeDetector.php:188
+msgid "Form settings changed (the specific setting is not tracked)."
+msgstr ""
+
+#. translators: %s: page address
+#: includes/Discovery/ChangeDetector.php:191
+#, php-format
+msgid "Form now appears on %s."
+msgstr ""
+
+#. translators: %s: page address
+#: includes/Discovery/ChangeDetector.php:194
+#, php-format
+msgid "Form no longer appears on %s."
+msgstr ""
+
+#: includes/Email/ConfigCheck.php:40
+msgid "This form builder cannot report its email settings yet."
+msgstr ""
+
+#: includes/Email/ConfigCheck.php:45
+msgid "The form no longer exists in its form builder."
+msgstr ""
+
+#: includes/Email/ConfigCheck.php:86
+#: includes/Email/ConfigCheck.php:88
+msgid "Notification email is on"
+msgstr ""
+
+#: includes/Email/ConfigCheck.php:86
+msgid "The notification email is switched off for this form, so nobody is told about new messages."
+msgstr ""
+
+#: includes/Email/ConfigCheck.php:88
+msgid "The notification email is switched on."
+msgstr ""
+
+#: includes/Email/ConfigCheck.php:93
+msgid "Recipient"
+msgstr ""
+
+#: includes/Email/ConfigCheck.php:95
+msgid "No recipient is set, so the email has nowhere to go."
+msgstr ""
+
+#: includes/Email/ConfigCheck.php:97
+msgid "The recipient is taken from a field the visitor fills in. Visitors could send your form's email to any address, and a bad or empty value stops the email."
+msgstr ""
+
+#. translators: %s: invalid entries
+#: includes/Email/ConfigCheck.php:111
+#, php-format
+msgid "These recipient entries are not valid email addresses: %s"
+msgstr ""
+
+#. translators: %s: masked addresses
+#: includes/Email/ConfigCheck.php:114
+#, php-format
+msgid "Sends to: %s"
+msgstr ""
+
+#: includes/Email/ConfigCheck.php:120
+msgid "Sender (From address)"
+msgstr ""
+
+#: includes/Email/ConfigCheck.php:122
+msgid "No sender is set. Mail servers may reject an email without a valid From address."
+msgstr ""
+
+#: includes/Email/ConfigCheck.php:124
+msgid "The sender is the visitor's own address. Many mail providers reject or mark such emails as spam because the website is not allowed to send for that domain. Use an address of your own site as sender and put the visitor in Reply-To."
+msgstr ""
+
+#: includes/Email/ConfigCheck.php:128
+msgid "The sender is not a valid email address."
+msgstr ""
+
+#. translators: %s: domain
+#: includes/Email/ConfigCheck.php:134
+#, php-format
+msgid "The sender uses the domain \"%s\", which is not this website's domain. Mail may be treated as spam unless that domain allows this server to send for it (SPF/DKIM)."
+msgstr ""
+
+#: includes/Email/ConfigCheck.php:136
+msgid "The sender is a valid address on this website's domain."
+msgstr ""
+
+#: includes/Email/ConfigCheck.php:143
+msgid "Subject"
+msgstr ""
+
+#: includes/Email/ConfigCheck.php:143
+msgid "The subject is empty. Emails without a subject are often filtered as spam."
+msgstr ""
+
+#: includes/Email/ConfigCheck.php:143
+msgid "A subject is set."
+msgstr ""
+
+#: includes/Email/ConfigCheck.php:149
+msgid "The message is empty, so you would receive an email without the visitor's answers."
+msgstr ""
+
+#: includes/Email/ConfigCheck.php:151
+msgid "The message does not contain any field of the form, so the visitor's answers would not be in the email."
+msgstr ""
+
+#: includes/Email/ConfigCheck.php:153
+msgid "The message includes the visitor's answers."
+msgstr ""
+
+#. translators: %s: tag names
+#: includes/Email/ConfigCheck.php:167
+#: includes/Email/ConfigCheck.php:169
+msgid "Mail tags"
+msgstr ""
+
+#. translators: %s: tag names
+#: includes/Email/ConfigCheck.php:167
+#, php-format
+msgid "These mail tags do not match any field of the form, so they stay empty or break the email: %s"
+msgstr ""
+
+#: includes/Email/ConfigCheck.php:169
+msgid "Every mail tag matches a field of the form."
+msgstr ""
+
+#: includes/Email/ConfigCheck.php:175
+#: includes/Email/ConfigCheck.php:177
+msgid "Reply-To"
+msgstr ""
+
+#: includes/Email/ConfigCheck.php:175
+msgid "A Reply-To header is set, so replying goes to the visitor."
+msgstr ""
+
+#: includes/Email/ConfigCheck.php:177
+msgid "No Reply-To header is set. Replying to the notification will not reach the visitor unless you add one."
+msgstr ""
+
+#: includes/Email/DnsCheck.php:42
+msgid "Enter a public domain name such as example.com (local and test domains cannot be checked)."
+msgstr ""
+
+#: includes/Email/DnsCheck.php:47
+msgid "Too many checks. Please wait a few minutes."
+msgstr ""
+
+#: includes/Email/DnsCheck.php:146
+msgid "DNS lookup"
+msgstr ""
+
+#: includes/Email/DnsCheck.php:146
+msgid "The DNS records could not be looked up from this server. Try again later; the result below may be incomplete."
+msgstr ""
+
+#. translators: %d: number of mail servers
+#: includes/Email/DnsCheck.php:153
+#: includes/Email/DnsCheck.php:155
+#: includes/Email/DnsCheck.php:157
+msgid "Mail servers (MX)"
+msgstr ""
+
+#. translators: %d: number of mail servers
+#: includes/Email/DnsCheck.php:153
+#, php-format
+msgid "The domain has %d mail server and can receive email."
+msgid_plural "The domain has %d mail servers and can receive email."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Email/DnsCheck.php:155
+msgid "The domain declares that it does not receive email (null MX). Replies and bounces to addresses on this domain will fail."
+msgstr ""
+
+#: includes/Email/DnsCheck.php:157
+msgid "The domain has no mail server (MX record). It cannot receive email, so replies and bounces to it fail."
+msgstr ""
+
+#: includes/Email/DnsCheck.php:161
+msgid "SPF (who may send for the domain)"
+msgstr ""
+
+#: includes/Email/DnsCheck.php:163
+msgid "No SPF record was found. Receivers cannot tell that your server may send email for this domain, so it is more likely to be treated as spam."
+msgstr ""
+
+#: includes/Email/DnsCheck.php:165
+msgid "More than one SPF record exists. This is invalid and receivers may ignore all of them. Merge them into one record."
+msgstr ""
+
+#: includes/Email/DnsCheck.php:170
+msgid "The SPF record needs more than 10 DNS lookups, which is not allowed. Receivers will treat it as broken. Remove unused services."
+msgstr ""
+
+#: includes/Email/DnsCheck.php:172
+msgid "The SPF record ends with a rule that allows everyone (or says nothing). Use \"~all\" or \"-all\" so spoofed email is not accepted."
+msgstr ""
+
+#: includes/Email/DnsCheck.php:174
+msgid "An SPF record exists with a strict ending."
+msgstr ""
+
+#: includes/Email/DnsCheck.php:176
+msgid "The SPF record has no clear ending rule (\"~all\" or \"-all\")."
+msgstr ""
+
+#: includes/Email/DnsCheck.php:181
+msgid "DKIM (signature)"
+msgstr ""
+
+#. translators: %s: selector names
+#: includes/Email/DnsCheck.php:184
+#, php-format
+msgid "A DKIM key was found (selector: %s)."
+msgstr ""
+
+#: includes/Email/DnsCheck.php:186
+msgid "None of the common DKIM selectors was found. This is not conclusive: your mail provider may use another selector name. Check your mail provider's instructions."
+msgstr ""
+
+#: includes/Email/DnsCheck.php:190
+msgid "DMARC (policy)"
+msgstr ""
+
+#: includes/Email/DnsCheck.php:192
+msgid "No DMARC record was found. Large mail providers increasingly expect one. Start with a \"none\" policy that only reports."
+msgstr ""
+
+#. translators: %s: policy
+#: includes/Email/DnsCheck.php:198
+#, php-format
+msgid "A DMARC record exists with the \"%s\" policy."
+msgstr ""
+
+#. translators: %s: policy
+#: includes/Email/DnsCheck.php:198
+#: includes/Email/DnsCheck.php:200
+msgid "No report address (rua) is set."
+msgstr ""
+
+#: includes/Email/DnsCheck.php:200
+msgid "A DMARC record exists with the \"none\" policy: it only monitors and does not protect. Move to \"quarantine\" once reports look clean."
+msgstr ""
+
+#: includes/Email/DnsCheck.php:202
+msgid "The DMARC record is not valid (no policy \"p=\" found)."
+msgstr ""
+
+#: includes/Email/MailTest.php:27
+msgid "Enter one valid email address."
+msgstr ""
+
+#: includes/Email/MailTest.php:32
+msgid "Too many test emails. Please wait a few minutes."
+msgstr ""
+
+#. translators: %s: site name
+#: includes/Email/MailTest.php:61
+#, php-format
+msgid "Inquiry Warden mail test for %s"
+msgstr ""
+
+#: includes/Email/MailTest.php:62
+msgid "This is a test email sent from your website to check that it can send email. You can ignore it."
+msgstr ""
+
+#: includes/Email/MailTest.php:62
+msgid "To confirm that this email reached you, open this link (valid for 7 days):"
+msgstr ""
+
+#: includes/Email/MailTest.php:121
+msgid "WordPress handed the email to its mail system without an error. Check the inbox (and spam folder) of the address you used. This does not prove it arrived."
+msgstr ""
+
+#: includes/Email/MailTest.php:123
+msgid "Your server cannot send email with PHP's built-in mail function. Install an SMTP plugin and connect it to a real mail account, or ask your host to enable mail."
+msgstr ""
+
+#: includes/Email/MailTest.php:125
+msgid "The mail server could not be reached. Check the SMTP host, port and encryption in your SMTP plugin, and that your host does not block outgoing mail ports."
+msgstr ""
+
+#: includes/Email/MailTest.php:127
+msgid "The mail server refused the login. Check the SMTP username and password (or app password) in your SMTP plugin."
+msgstr ""
+
+#: includes/Email/MailTest.php:129
+msgid "The address or sender was rejected as invalid. Check the recipient and the \"From\" address."
+msgstr ""
+
+#: includes/Email/MailTest.php:131
+msgid "The email could not be sent for a reason that could not be identified. See the technical message below."
+msgstr ""
+
+#: includes/Email/Receipt.php:56
+msgid "Thank you. The test email reached you. This only confirms that the message arrived; you can close this page."
+msgstr ""
+
+#: includes/Email/Receipt.php:57
+msgid "This confirmation link is not valid any more."
+msgstr ""
+
+#: includes/Email/Report.php:97
+msgid "Server cannot send mail"
+msgstr ""
+
+#: includes/Email/Report.php:98
+msgid "Mail server unreachable"
+msgstr ""
+
+#: includes/Email/Report.php:99
+msgid "Mail login refused"
+msgstr ""
+
+#: includes/Email/Report.php:100
+msgid "Invalid address"
+msgstr ""
+
+#: includes/Email/Report.php:101
+msgid "Unidentified reason"
+msgstr ""
+
+#: includes/Email/Report.php:119
+msgid "You are not allowed to download this report."
+msgstr ""
+
+#: includes/Email/Report.php:124
+msgid "Invalid period."
+msgstr ""
+
+#: includes/Email/SmtpCompat.php:76
+msgid "Mail plugin"
+msgstr ""
+
+#: includes/Email/SmtpCompat.php:79
+msgid "No mail or SMTP plugin was found. WordPress uses the server's own mail function, which many hosts block or which lands in spam. An SMTP plugin connected to a real mail account is more reliable."
+msgstr ""
+
+#. translators: %s: plugin name
+#: includes/Email/SmtpCompat.php:82
+#, php-format
+msgid "%s handles email sending."
+msgstr ""
+
+#. translators: %s: plugin names
+#: includes/Email/SmtpCompat.php:85
+#, php-format
+msgid "Several mail plugins are active (%s). They can fight over how email is sent. Keep only one."
+msgstr ""
+
+#: includes/Email/SmtpCompat.php:87
+msgid "Mail function"
+msgstr ""
+
+#: includes/Email/SmtpCompat.php:89
+msgid "WordPress's own mail function is in use."
+msgstr ""
+
+#. translators: %s: plugin name
+#: includes/Email/SmtpCompat.php:92
+#, php-format
+msgid "The mail function is replaced by %s. Errors may be reported only in that plugin's own log."
+msgstr ""
+
+#. translators: %s: plugin or file hint
+#: includes/Email/SmtpCompat.php:95
+#, php-format
+msgid "The mail function is replaced by code outside WordPress (%s). Email results and errors may not be visible to this plugin."
+msgstr ""
+
+#. translators: %s: plugin or file hint
+#: includes/Email/SmtpCompat.php:95
+msgid "unknown source"
+msgstr ""
+
+#: includes/Email/SmtpCompat.php:98
+#: includes/Email/SmtpCompat.php:100
+#: includes/Email/SmtpCompat.php:102
+msgid "Mail hooks"
+msgstr ""
+
+#: includes/Email/SmtpCompat.php:98
+msgid "Something intercepts email before it is sent (the pre_wp_mail filter). Emails may be skipped or sent by another system."
+msgstr ""
+
+#: includes/Email/SmtpCompat.php:100
+msgid "The sender address or name is changed by a plugin or theme. A forced From address overrides what each form sets."
+msgstr ""
+
+#: includes/Email/SmtpCompat.php:102
+msgid "No plugin intercepts email or forces the sender."
+msgstr ""
+
+#: includes/Email/SmtpCompat.php:104
+msgid "Last mail test"
+msgstr ""
+
+#: includes/Email/SmtpCompat.php:106
+msgid "No test email has been sent yet. Use the Email test below."
+msgstr ""
+
+#: includes/Email/SmtpCompat.php:108
+msgid "The last test email was accepted by the mail system."
+msgstr ""
+
+#: includes/Email/Timeline.php:28
+msgid "Submitted on your website"
+msgstr ""
+
+#: includes/Email/Timeline.php:35
+msgid "Saved by Inquiry Warden"
+msgstr ""
+
+#. translators: %d: seconds
+#: includes/Email/Timeline.php:38
+#, php-format
+msgid "Saved %d seconds after it was sent (the first attempt had to be retried)."
+msgstr ""
+
+#: includes/Email/Timeline.php:44
+msgid "Notification email"
+msgstr ""
+
+#: includes/Email/Timeline.php:46
+msgid "This form builder does not report email handover."
+msgstr ""
+
+#: includes/Email/Timeline.php:49
+msgid "Not applicable: this entry was imported, recovered or created by a test."
+msgstr ""
+
+#: includes/Email/Timeline.php:70
+msgid "Handed to the mail system without an error."
+msgstr ""
+
+#: includes/Email/Timeline.php:79
+msgid "Email notification is switched off for this form, so no email was expected."
+msgstr ""
+
+#: includes/Email/Timeline.php:82
+msgid "Still within the first minutes; the email may not be recorded yet."
+msgstr ""
+
+#: includes/Email/Timeline.php:84
+msgid "No email handover was recorded and this form builder cannot say whether one was expected."
+msgstr ""
+
+#: includes/Email/Timeline.php:87
+msgid "No notification email was recorded for this submission. It may not have been sent (spam-flagged submissions are not emailed by the form builder)."
+msgstr ""
+
+#: includes/Email/Timeline.php:94
+msgid "Arrival in the inbox"
+msgstr ""
+
+#: includes/Email/Timeline.php:96
+msgid "This cannot be checked automatically. Use the Email test with its confirmation link to prove that your website's email reaches your inbox."
+msgstr ""
+
+#: includes/Logging/Viewer.php:33
+msgid "Unknown level."
+msgstr ""
+
+#: includes/Logging/Viewer.php:44
+msgid "Invalid form."
+msgstr ""
+
+#: includes/Logging/Viewer.php:52
+msgid "Use dates like 2026-01-31."
+msgstr ""
+
+#: includes/Logging/Viewer.php:58
+msgid "The start date is after the end date."
+msgstr ""
+
+#: includes/Logging/Viewer.php:63
+msgid "The search text is too long."
+msgstr ""
+
+#: includes/Monitoring/Scheduler.php:84
+msgid "Unsupported interval."
+msgstr ""
+
+#: includes/Monitoring/Scheduler.php:91
+msgid "Only active forms can be monitored."
+msgstr ""
+
+#: includes/Monitoring/Scheduler.php:95
+msgid "This form builder cannot be monitored yet."
+msgstr ""
+
+#: includes/Monitoring/Scheduler.php:105
+msgid "Monitoring is not paused."
+msgstr ""
+
+#: includes/Monitoring/Scheduler.php:115
+msgid "Monitoring is not running."
+msgstr ""
+
+#: includes/Monitoring/Scheduler.php:137
+#: includes/Submissions/Flags.php:22
+msgid "Unknown action."
+msgstr ""
+
+#: includes/Permissions/Access.php:19
+msgid "View submissions"
+msgstr ""
+
+#: includes/Permissions/Access.php:20
+msgid "Read the inbox and the analytics of submissions."
+msgstr ""
+
+#: includes/Permissions/Access.php:25
+msgid "Manage submissions"
+msgstr ""
+
+#: includes/Permissions/Access.php:26
+msgid "Change status, star, archive, resend and recover submissions."
+msgstr ""
+
+#: includes/Permissions/Access.php:31
+msgid "Add notes"
+msgstr ""
+
+#: includes/Permissions/Access.php:32
+msgid "Write internal notes on submissions."
+msgstr ""
+
+#: includes/Permissions/Access.php:37
+msgid "Export data"
+msgstr ""
+
+#: includes/Permissions/Access.php:38
+msgid "Download submissions as files."
+msgstr ""
+
+#: includes/Permissions/Access.php:43
+msgid "Import data"
+msgstr ""
+
+#: includes/Permissions/Access.php:44
+msgid "Load submissions from a file."
+msgstr ""
+
+#: includes/Permissions/Access.php:49
+msgid "Delete data"
+msgstr ""
+
+#: includes/Permissions/Access.php:50
+msgid "Permanently delete submissions and attachments."
+msgstr ""
+
+#: includes/Permissions/Access.php:55
+msgid "See private fields"
+msgstr ""
+
+#: includes/Permissions/Access.php:56
+msgid "See fields classified as private (passwords, ID numbers) and download attachments."
+msgstr ""
+
+#: includes/Permissions/Access.php:61
+msgid "View monitoring"
+msgstr ""
+
+#: includes/Permissions/Access.php:62
+msgid "See forms, tests, alerts, analytics, reports and the troubleshooting guide."
+msgstr ""
+
+#: includes/Permissions/Access.php:67
+msgid "Manage monitoring"
+msgstr ""
+
+#: includes/Permissions/Access.php:68
+msgid "Run tests, acknowledge and assign alerts, change form monitoring."
+msgstr ""
+
+#: includes/Permissions/Access.php:73
+msgid "View logs"
+msgstr ""
+
+#: includes/Permissions/Access.php:74
+msgid "Read the plugin log and download diagnostic reports."
+msgstr ""
+
+#: includes/Permissions/Access.php:79
+msgid "Manage settings"
+msgstr ""
+
+#: includes/Permissions/Access.php:80
+msgid "Change every plugin setting, including who has access."
+msgstr ""
+
+#: includes/Permissions/Access.php:129
+msgid "Send a list of capabilities."
+msgstr ""
+
+#: includes/Permissions/Access.php:135
+msgid "Unknown capability."
+msgstr ""
+
+#. translators: 1: capability, 2: required capability
+#: includes/Permissions/Access.php:142
+#, php-format
+msgid "\"%1$s\" also needs \"%2$s\"."
+msgstr ""
+
+#: includes/Permissions/Access.php:156
+#: includes/Permissions/Access.php:187
+msgid "Role not found."
+msgstr ""
+
+#: includes/Permissions/Access.php:159
+msgid "The administrator role always has full access and cannot be changed."
+msgstr ""
+
+#: includes/Permissions/Access.php:167
+msgid "You belong to this role; removing \"Manage settings\" would lock you out."
+msgstr ""
+
+#: includes/Privacy/Privacy.php:67
+#: includes/Privacy/Privacy.php:76
+msgid "Inquiry Warden submissions"
+msgstr ""
+
+#: includes/Privacy/Privacy.php:96
+msgid "Form builder"
+msgstr ""
+
+#: includes/Privacy/Privacy.php:100
+msgid "Submitted at (UTC)"
+msgstr ""
+
+#: includes/Privacy/Privacy.php:112
+msgid "Form submissions"
+msgstr ""
+
+#: includes/Privacy/Privacy.php:144
+msgid "This site stores a local copy of form submissions in its own database so that inquiries are not lost. Visitor IP address and browser details are not stored unless the site administrator enables it. No data is sent to an external service unless the administrator connects the optional cloud service and enables data sync."
+msgstr ""
+
+#: includes/Privacy/Privacy.php:145
+msgid "If the administrator turns on conversion tracking, pages that contain a monitored form count how often the form is shown. Only a number per form and day is stored in this site's own database. No cookie is set, and no IP address, browser details, page address or visitor identifier is stored; a short-lived one-way hash in a temporary cache prevents counting the same visitor repeatedly for 30 minutes. Browsers that send Do Not Track or Global Privacy Control are not counted. Nothing is sent to an external service."
+msgstr ""
+
+#: includes/Queue/Queue.php:47
+msgid "Every minute (Inquiry Warden)"
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:48
+msgid "Run the test again"
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:48
+msgid "The problem may already be over. A passing test closes this alert by itself."
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:49
+msgid "Follow the troubleshooting guide for this kind of problem"
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:49
+msgid "A checklist of the usual causes, most common first."
+msgstr ""
+
+#. translators: 1: kind of change, 2: name
+#: includes/Recovery/Suggestions.php:55
+#, php-format
+msgid "Review the recent change: %1$s %2$s"
+msgstr ""
+
+#. translators: %d: minutes
+#: includes/Recovery/Suggestions.php:55
+#, php-format
+msgid "It happened %d minutes before the first failure. If you can, undo it on a copy of the site first."
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:65
+msgid "Rescan your forms"
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:65
+msgid "The form may have been moved or removed from its page; a rescan updates where the plugin looks."
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:68
+msgid "Open the form details"
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:68
+msgid "See the latest test results, pages and history of this form."
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:70
+msgid "Check the mail setup and send a test email"
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:70
+msgid "Notification emails depend on the mail setup of this website."
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:72
+msgid "Read the recent submissions in the Inbox"
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:72
+msgid "While emails fail, enquiries can arrive without anyone being told. The Inbox lists the ones that were saved."
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:73
+msgid "See how often emails fail"
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:73
+msgid "The email analytics show the trend and the reasons."
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:76
+msgid "Check for submissions that need to be recovered"
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:76
+msgid "If visitors submitted but nothing arrived, the Recovery screen may list them."
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:79
+msgid "Compare with earlier weeks"
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:79
+msgid "The analytics show whether this is a real drop or a normal quiet period."
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:84
+msgid "See the speed and failure trend"
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:84
+msgid "The analytics show when it started."
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:86
+msgid "Check the webhook addresses and their receivers"
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:86
+msgid "Open the webhook settings, send a test and look at the last result of each endpoint."
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:88
+msgid "See the delivery results"
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:88
+msgid "The webhook section of the analytics shows successes, failures and the main reason."
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:92
+msgid "Check the test schedule"
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:92
+msgid "Scheduled tests need WordPress scheduled tasks (WP-Cron) to run."
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:108
+msgid "This alert is already closed."
+msgstr ""
+
+#: includes/Recovery/Suggestions.php:112
+msgid "This action is not suggested for this alert."
+msgstr ""
+
+#: includes/Rest/AlertsController.php:202
+#: includes/Rest/AlertsController.php:214
+msgid "Rule not found."
+msgstr ""
+
+#: includes/Rest/AlertsController.php:260
+#: includes/Rest/AlertsController.php:273
+#: includes/Rest/AlertsController.php:282
+msgid "Channel not found."
+msgstr ""
+
+#: includes/Rest/AlertsController.php:295
+msgid "Test message from Inquiry Warden"
+msgstr ""
+
+#: includes/Rest/AlertsController.php:296
+msgid "This is a test. Your alert channel is working. No action is needed."
+msgstr ""
+
+#: includes/Rest/BaseController.php:142
+msgid "Authentication required."
+msgstr ""
+
+#: includes/Rest/BaseController.php:145
+#: includes/Rest/DiagnosticsController.php:117
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/Rest/BaseController.php:159
+msgid "Too many requests. Please slow down."
+msgstr ""
+
+#: includes/Rest/DiagnosticsController.php:161
+msgid "Log entry not found."
+msgstr ""
+
+#: includes/Rest/EmailController.php:48
+#: includes/Rest/ManageController.php:145
+#: includes/Rest/SubmissionsController.php:169
+#: includes/Submissions/Duplicates.php:99
+#: includes/Submissions/Flags.php:26
+msgid "Submission not found."
+msgstr ""
+
+#: includes/Rest/ImportController.php:43
+msgid "Choose a file to import."
+msgstr ""
+
+#: includes/Rest/IssuesController.php:26
+#: includes/Rest/TrackingController.php:39
+msgid "Send {\"enabled\": true} or {\"enabled\": false}."
+msgstr ""
+
+#: includes/Rest/ManageController.php:167
+#: includes/Rest/ManageController.php:197
+msgid "Note not found."
+msgstr ""
+
+#: includes/Rest/ManageController.php:170
+msgid "You can only edit your own notes."
+msgstr ""
+
+#: includes/Rest/ManageController.php:200
+msgid "You can only delete your own notes."
+msgstr ""
+
+#: includes/Rest/RecoveryController.php:47
+msgid "Entry not found."
+msgstr ""
+
+#: includes/Rest/SettingsController.php:141
+msgid "Unknown settings fields."
+msgstr ""
+
+#: includes/Rest/TestsController.php:111
+msgid "A test for this form just ran. Please wait a few seconds."
+msgstr ""
+
+#: includes/Rest/TestsController.php:184
+#: includes/Testing/History.php:107
+msgid "Test run not found."
+msgstr ""
+
+#: includes/Rest/WorkerController.php:47
+msgid "Unknown or inactive form."
+msgstr ""
+
+#: includes/Rest/WorkerController.php:51
+msgid "This builder cannot be tested yet."
+msgstr ""
+
+#: includes/Rest/WorkerController.php:60
+msgid "No page of this site is known for this form."
+msgstr ""
+
+#: includes/Rest/WorkerController.php:90
+msgid "The result is too large."
+msgstr ""
+
+#: includes/Rest/WorkerController.php:100
+msgid "The body must be JSON."
+msgstr ""
+
+#: includes/Sdk.php:69
+msgid "This custom check returned something Inquiry Warden could not read."
+msgstr ""
+
+#: includes/Sdk.php:87
+msgid "This custom check crashed. The other checks were not affected."
+msgstr ""
+
+#: includes/Status/Page.php:36
+msgid "Form status"
+msgstr ""
+
+#: includes/Status/Page.php:57
+msgid "This setting must be true or false."
+msgstr ""
+
+#: includes/Status/Page.php:61
+msgid "The title needs 1 to 80 characters."
+msgstr ""
+
+#. translators: %d: number
+#: includes/Status/Page.php:95
+#: includes/Status/Page.php:106
+#, php-format
+msgid "Form %d"
+msgstr ""
+
+#: includes/Status/Page.php:130
+msgid "Operational"
+msgstr ""
+
+#: includes/Status/Page.php:131
+msgid "Degraded"
+msgstr ""
+
+#: includes/Status/Page.php:132
+msgid "Not working"
+msgstr ""
+
+#: includes/Status/Page.php:133
+msgid "No data yet"
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/Status/Page.php:153
+#, php-format
+msgid "Last checked: %s"
+msgstr ""
+
+#: includes/Status/Page.php:156
+msgid "Recent incidents"
+msgstr ""
+
+#. translators: 1: form, 2: start, 3: end or "ongoing"
+#: includes/Status/Page.php:158
+#, php-format
+msgid "%1$s: %2$s - %3$s"
+msgstr ""
+
+#. translators: 1: form, 2: start, 3: end or "ongoing"
+#: includes/Status/Page.php:158
+msgid "ongoing"
+msgstr ""
+
+#: includes/Submissions/Download.php:48
+msgid "You are not allowed to download this file."
+msgstr ""
+
+#: includes/Submissions/Download.php:55
+#: includes/Testing/Evidence.php:47
+msgid "File not found."
+msgstr ""
+
+#: includes/Submissions/Duplicates.php:95
+msgid "Unknown classification."
+msgstr ""
+
+#: includes/Submissions/Duplicates.php:102
+msgid "This submission is not flagged as a possible duplicate."
+msgstr ""
+
+#: includes/Submissions/Export.php:46
+msgid "You are not allowed to export submissions."
+msgstr ""
+
+#: includes/Submissions/Export.php:102
+msgid "Invalid export options."
+msgstr ""
+
+#: includes/Submissions/Export.php:116
+msgid "Too many rows to export at once. Narrow the filters."
+msgstr ""
+
+#: includes/Submissions/Importer.php:34
+msgid "The file could not be read."
+msgstr ""
+
+#: includes/Submissions/Importer.php:37
+msgid "Only .json and .csv files exported by Inquiry Warden can be imported."
+msgstr ""
+
+#: includes/Submissions/Importer.php:40
+msgid "The file is larger than 10 MB."
+msgstr ""
+
+#: includes/Submissions/Importer.php:44
+msgid "The file is not valid UTF-8."
+msgstr ""
+
+#: includes/Submissions/Importer.php:53
+msgid "The file has more than 20,000 rows."
+msgstr ""
+
+#: includes/Submissions/Importer.php:106
+#: includes/Submissions/Importer.php:114
+msgid "Unknown import. Please preview the file again."
+msgstr ""
+
+#: includes/Submissions/Importer.php:110
+msgid "The preview has expired. Please preview the file again."
+msgstr ""
+
+#: includes/Submissions/Importer.php:149
+msgid "The JSON file must contain a list of submissions exported by Inquiry Warden."
+msgstr ""
+
+#: includes/Submissions/Importer.php:163
+msgid "The CSV header does not match an Inquiry Warden export."
+msgstr ""
+
+#: includes/Submissions/Importer.php:195
+msgid "Missing or invalid builder."
+msgstr ""
+
+#: includes/Submissions/Importer.php:203
+msgid "Missing or invalid date."
+msgstr ""
+
+#: includes/Submissions/Importer.php:206
+msgid "Missing fields."
+msgstr ""
+
+#: includes/Submissions/Importer.php:212
+msgid "Invalid field name or value."
+msgstr ""
+
+#: includes/Submissions/Notes.php:40
+msgid "Former user"
+msgstr ""
+
+#: includes/Submissions/Notes.php:59
+msgid "A note cannot be empty."
+msgstr ""
+
+#: includes/Submissions/Notes.php:62
+msgid "The note is too long."
+msgstr ""
+
+#: includes/Submissions/Recovery.php:61
+msgid "Nothing to recover here."
+msgstr ""
+
+#: includes/Submissions/Recovery.php:65
+msgid "No submission data was captured for this entry, so it cannot be recovered."
+msgstr ""
+
+#: includes/Submissions/Recovery.php:74
+msgid "The submission still could not be stored."
+msgstr ""
+
+#: includes/Submissions/Recovery.php:77
+msgid "The captured data is not valid and cannot be stored."
+msgstr ""
+
+#: includes/Testing/Availability.php:83
+msgid "Nothing to do."
+msgstr ""
+
+#: includes/Testing/Availability.php:85
+msgid "The page redirects before loading. Make sure the address used on your site points straight to the final page."
+msgstr ""
+
+#: includes/Testing/Availability.php:87
+msgid "The page loads, but slowly. Visitors may leave before the form appears; check caching, hosting speed and heavy plugins."
+msgstr ""
+
+#: includes/Testing/Availability.php:89
+msgid "The page does not exist (404). It may be unpublished, deleted or have a changed address. Republish it or update links."
+msgstr ""
+
+#: includes/Testing/Availability.php:91
+msgid "The page was removed on purpose (410). Restore it or remove the form from your navigation."
+msgstr ""
+
+#: includes/Testing/Availability.php:93
+msgid "Access is refused (403). A security plugin, firewall or server rule may be blocking visitors."
+msgstr ""
+
+#: includes/Testing/Availability.php:95
+msgid "Visitors are asked to log in. Make the page public or move the form to a public page."
+msgstr ""
+
+#: includes/Testing/Availability.php:97
+msgid "The server is limiting requests (429). A firewall or hosting limit may also block real visitors."
+msgstr ""
+
+#: includes/Testing/Availability.php:99
+msgid "The site answered \"service unavailable\" (503). It may be in maintenance mode or overloaded."
+msgstr ""
+
+#: includes/Testing/Availability.php:101
+msgid "The server failed while building the page (5xx). Check your PHP error log and recently changed plugins or themes."
+msgstr ""
+
+#: includes/Testing/Availability.php:103
+msgid "The server refused the request. Check the page address and any access rules."
+msgstr ""
+
+#: includes/Testing/Availability.php:105
+msgid "The page sends visitors to another website. Check redirect rules and the page settings."
+msgstr ""
+
+#: includes/Testing/Availability.php:107
+msgid "The page redirects in a circle. Check redirect plugins, HTTPS/www rules and the permalink settings."
+msgstr ""
+
+#: includes/Testing/Availability.php:109
+msgid "The page did not answer in time. The server may be overloaded or stuck."
+msgstr ""
+
+#: includes/Testing/Availability.php:111
+msgid "The website address could not be found. Check the domain and DNS settings."
+msgstr ""
+
+#: includes/Testing/Availability.php:113
+msgid "The secure connection (HTTPS certificate) has a problem. Renew or fix the certificate."
+msgstr ""
+
+#: includes/Testing/Availability.php:115
+#: includes/Testing/BasicChecker.php:357
+msgid "The page could not be requested because of a network problem."
+msgstr ""
+
+#: includes/Testing/Availability.php:117
+msgid "This address is not on your own website, so it is never requested."
+msgstr ""
+
+#: includes/Testing/Availability.php:119
+msgid "The result could not be classified."
+msgstr ""
+
+#: includes/Testing/BasicChecker.php:43
+msgid "Page can be reached"
+msgstr ""
+
+#: includes/Testing/BasicChecker.php:45
+msgid "This address is not on your own website, so it was not requested (off-site requests are never made)."
+msgstr ""
+
+#: includes/Testing/BasicChecker.php:65
+msgid "Redirects"
+msgstr ""
+
+#: includes/Testing/BasicChecker.php:67
+msgid "The page redirects to another website. The redirect was not followed."
+msgstr ""
+
+#. translators: %d: number of redirects
+#: includes/Testing/BasicChecker.php:69
+#, php-format
+msgid "The page redirected %d time(s) before loading."
+msgstr ""
+
+#: includes/Testing/BasicChecker.php:77
+msgid "The page did not load because it redirects away from this website."
+msgstr ""
+
+#: includes/Testing/BasicChecker.php:86
+msgid "The page requires a login, so visitors cannot reach the form."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: includes/Testing/BasicChecker.php:95
+#, php-format
+msgid "The page answered with HTTP %d."
+msgstr ""
+
+#: includes/Testing/BasicChecker.php:103
+msgid "Server answered slowly"
+msgstr ""
+
+#: includes/Testing/BasicChecker.php:103
+msgid "The first request to this page timed out and the second one worked. This often means your server has very few PHP workers and cannot answer a request made to itself while it is busy. The real-browser test (a later feature) does not have this limit."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: includes/Testing/BasicChecker.php:106
+#, php-format
+msgid "The page loaded (HTTP %d)."
+msgstr ""
+
+#. translators: %d: milliseconds
+#: includes/Testing/BasicChecker.php:114
+msgid "Page speed"
+msgstr ""
+
+#. translators: %d: milliseconds
+#: includes/Testing/BasicChecker.php:114
+#, php-format
+msgid "The page took %d ms to answer (slow)."
+msgstr ""
+
+#: includes/Testing/BasicChecker.php:134
+msgid "Form is in the page"
+msgstr ""
+
+#: includes/Testing/BasicChecker.php:136
+msgid "The form was not found in the page HTML. It may have been removed, or it is drawn only by JavaScript."
+msgstr ""
+
+#: includes/Testing/BasicChecker.php:137
+#: includes/Testing/BasicChecker.php:145
+#: includes/Testing/BasicChecker.php:168
+msgid "Fields are in the form"
+msgstr ""
+
+#: includes/Testing/BasicChecker.php:137
+#: includes/Testing/BasicChecker.php:138
+msgid "Skipped because the form was not found."
+msgstr ""
+
+#: includes/Testing/BasicChecker.php:138
+#: includes/Testing/BasicChecker.php:146
+#: includes/Testing/BasicChecker.php:183
+msgid "Submit button is in the form"
+msgstr ""
+
+#: includes/Testing/BasicChecker.php:141
+msgid "The form markup was found in the page."
+msgstr ""
+
+#: includes/Testing/BasicChecker.php:145
+msgid "The fields are drawn by JavaScript, so they cannot be checked in the page HTML. The real-browser test can check them."
+msgstr ""
+
+#: includes/Testing/BasicChecker.php:146
+msgid "The submit button is drawn by JavaScript, so it cannot be checked in the page HTML."
+msgstr ""
+
+#: includes/Testing/BasicChecker.php:170
+msgid "The form builder did not report any fields to compare."
+msgstr ""
+
+#. translators: %s: comma separated field names
+#: includes/Testing/BasicChecker.php:173
+#, php-format
+msgid "These fields are missing from the page: %s"
+msgstr ""
+
+#. translators: %d: number of fields
+#: includes/Testing/BasicChecker.php:179
+#, php-format
+msgid "All %d fields reported by the form builder are in the page."
+msgstr ""
+
+#: includes/Testing/BasicChecker.php:185
+msgid "A submit button was found."
+msgstr ""
+
+#: includes/Testing/BasicChecker.php:187
+msgid "No submit button was found in the form."
+msgstr ""
+
+#. translators: %s: protections
+#: includes/Testing/BasicChecker.php:200
+#, php-format
+msgid "Configured but not found in the page HTML: %s. It may be added by JavaScript; the real-browser test can confirm."
+msgstr ""
+
+#. translators: %s: protections
+#: includes/Testing/BasicChecker.php:207
+#, php-format
+msgid "Found in the page: %s. Whether it loads and works is checked by the real-browser test."
+msgstr ""
+
+#: includes/Testing/BasicChecker.php:212
+msgid "No CAPTCHA or visible anti-spam field was found. The server may still filter spam."
+msgstr ""
+
+#: includes/Testing/BasicChecker.php:220
+msgid "Form security"
+msgstr ""
+
+#: includes/Testing/BasicChecker.php:313
+msgid "Too many redirects (more than 5)."
+msgstr ""
+
+#: includes/Testing/BasicChecker.php:351
+msgid "The page did not answer within 15 seconds."
+msgstr ""
+
+#: includes/Testing/BasicChecker.php:353
+msgid "A secure connection (HTTPS/SSL) problem prevented loading the page."
+msgstr ""
+
+#: includes/Testing/BasicChecker.php:355
+msgid "The website address could not be found (DNS problem)."
+msgstr ""
+
+#: includes/Testing/BrowserResults.php:27
+msgid "Unknown form."
+msgstr ""
+
+#: includes/Testing/BrowserResults.php:31
+msgid "Invalid run type."
+msgstr ""
+
+#: includes/Testing/BrowserResults.php:35
+msgid "A result needs between 1 and 200 checks."
+msgstr ""
+
+#: includes/Testing/BrowserResults.php:41
+msgid "A check has an invalid key or status."
+msgstr ""
+
+#: includes/Testing/BrowserResults.php:177
+msgid "Invalid screenshot (a PNG up to 1.5 MB is required)."
+msgstr ""
+
+#: includes/Testing/Evidence.php:40
+msgid "You are not allowed to view this file."
+msgstr ""
+
+#: includes/Testing/History.php:110
+msgid "These runs belong to different forms."
+msgstr ""
+
+#: includes/Testing/History.php:222
+msgid "Unknown baseline."
+msgstr ""
+
+#: includes/Testing/History.php:226
+msgid "This form has no finished tests yet."
+msgstr ""
+
+#: includes/Testing/History.php:236
+msgid "There is no earlier passing test to compare with."
+msgstr ""
+
+#: includes/Testing/History.php:236
+msgid "There is no earlier test to compare with."
+msgstr ""
+
+#: includes/Testing/Protection.php:31
+msgid "Google reCAPTCHA"
+msgstr ""
+
+#: includes/Testing/Protection.php:32
+msgid "hCaptcha"
+msgstr ""
+
+#: includes/Testing/Protection.php:33
+msgid "Cloudflare Turnstile"
+msgstr ""
+
+#: includes/Testing/Protection.php:34
+msgid "Quiz question"
+msgstr ""
+
+#: includes/Testing/Protection.php:35
+msgid "Honeypot field"
+msgstr ""
+
+#: includes/Testing/Protection.php:36
+msgid "Akismet spam filter"
+msgstr ""
+
+#. translators: 1: attempt, 2: maximum
+#: includes/Testing/Retest.php:83
+#, php-format
+msgid "Retest %1$d of %2$d"
+msgstr ""
+
+#: includes/Testing/Runner.php:27
+msgid "Only active forms can be tested."
+msgstr ""
+
+#: includes/Testing/Runner.php:31
+msgid "This form builder is not active or cannot be tested yet."
+msgstr ""
+
+#: includes/Testing/Runner.php:35
+msgid "No page with this form was found, so there is nothing to test. Add the form to a page and rescan."
+msgstr ""
+
+#: includes/Testing/Runner.php:92
+msgid "Nothing could be tested (every check was skipped)."
+msgstr ""
+
+#: includes/Testing/Runner.php:101
+msgid "The test stopped because of an unexpected error. See the log."
+msgstr ""
+
+#: includes/Testing/Security.php:18
+msgid "The page is served over http, not https."
+msgstr ""
+
+#: includes/Testing/Security.php:19
+msgid "The form sends its data over plain http from a secure page."
+msgstr ""
+
+#: includes/Testing/Security.php:20
+msgid "The form sends its data to another website."
+msgstr ""
+
+#: includes/Testing/Security.php:21
+msgid "The form action is a script address (javascript:)."
+msgstr ""
+
+#: includes/Testing/Security.php:22
+msgid "Password or card-like fields are on a page that is not secure."
+msgstr ""
+
+#: includes/Testing/Security.php:23
+msgid "The secure page loads parts over plain http (mixed content)."
+msgstr ""
+
+#: includes/Testing/Security.php:24
+msgid "The form uses GET, so what visitors type ends up in the address and in server logs."
+msgstr ""
+
+#: includes/Testing/Security.php:128
+msgid "No security problem was found in the form and its page (checked in the page HTML)."
+msgstr ""

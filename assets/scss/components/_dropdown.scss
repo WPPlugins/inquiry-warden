@@ -1,0 +1,128 @@
+// Dropdown replaces the native select. Built on details/summary; assets/js/dropdown.js adds outside-click, Escape and arrow keys.
+.inqw-dropdown {
+    position: relative;
+    display: block;
+
+    // The native select stays in the page for scripts and form posts, but is not drawn.
+    &__native {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        margin: -1px;
+        padding: 0;
+        overflow: hidden;
+        clip-path: inset(50%);
+        border: 0;
+        white-space: nowrap;
+    }
+
+    &__trigger {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: var(--inqw-spacing-sm);
+        min-height: 36px;
+        padding: 0 var(--inqw-spacing-sm) 0 12px;
+        border: 1px solid var(--inqw-color-border);
+        border-radius: var(--inqw-radius-md);
+        background: var(--inqw-color-surface);
+        color: var(--inqw-color-text);
+        cursor: pointer;
+        list-style: none;
+        user-select: none;
+
+        &::-webkit-details-marker {
+            display: none;
+        }
+
+        &:hover {
+            border-color: var(--inqw-color-primary);
+        }
+
+        &:focus-visible,
+        &:active {
+            border-color: var(--inqw-color-primary);
+            outline: 0;
+            box-shadow: none;
+        }
+    }
+
+    &__value--placeholder {
+        color: var(--inqw-color-muted);
+    }
+
+    &__chevron {
+        flex: none;
+        width: 16px;
+        height: 16px;
+        fill: none;
+        stroke: var(--inqw-color-muted);
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        transition: transform 0.15s ease;
+    }
+
+    // Open dropdown keeps the focused look.
+    &[open] > &__trigger {
+        border-color: var(--inqw-color-primary);
+        box-shadow: none;
+    }
+
+    &[open] &__chevron {
+        transform: rotate(180deg);
+    }
+
+    &__menu {
+        position: absolute;
+        z-index: 10;
+        top: calc(100% + 4px);
+        left: 0;
+        box-sizing: border-box;
+        min-width: 100%;
+        margin: 0;
+        padding: var(--inqw-spacing-xs);
+        list-style: none;
+        border: 1px solid var(--inqw-color-border);
+        border-radius: var(--inqw-radius-md);
+        background: var(--inqw-color-surface);
+        box-shadow: 0 8px 24px rgb(17 24 39 / 12%);
+    }
+
+    &--up &__menu {
+        top: auto;
+        bottom: calc(100% + 4px);
+    }
+
+    &__option {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: var(--inqw-spacing-md);
+        padding: var(--inqw-spacing-sm) 10px;
+        border-radius: var(--inqw-radius-sm);
+        color: var(--inqw-color-text);
+        white-space: nowrap;
+        cursor: pointer;
+
+        &:hover,
+        &:focus-visible {
+            background: var(--inqw-color-surface-alt);
+        }
+
+        &[aria-selected="true"] {
+            background: var(--inqw-badge-info-bg);
+            color: var(--inqw-badge-info-fg);
+
+            &::after {
+                content: "\2713";
+                font-size: 13px;
+            }
+        }
+
+        &[aria-disabled="true"] {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+    }
+}

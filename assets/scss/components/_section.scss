@@ -1,0 +1,36 @@
+// One settings group: title and description on the left, controls on the right.
+.inqw-section {
+    display: grid;
+    grid-template-columns: minmax(180px, 1fr) minmax(0, 2fr);
+    gap: var(--inqw-spacing-lg);
+    padding: var(--inqw-spacing-lg) 0;
+    border-top: 1px solid var(--inqw-color-border);
+
+    &:first-child {
+        border-top: 0;
+    }
+
+    &__title {
+        margin: 0 0 var(--inqw-spacing-xs);
+        font-size: 16px;
+        font-weight: var(--inqw-font-weight-medium);
+        line-height: 24px;
+    }
+
+    &__desc {
+        margin: 0;
+        color: var(--inqw-color-muted);
+    }
+
+    &__body {
+        display: flex;
+        flex-direction: column;
+        gap: var(--inqw-spacing-md);
+        min-width: 0;
+    }
+
+    @media (max-width: 782px) {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--inqw-spacing-md);
+    }
+}

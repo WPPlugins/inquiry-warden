@@ -1,0 +1,61 @@
+.inqw-notice {
+    position: relative;
+    margin: 0 0 var(--inqw-spacing-md);
+    padding: 14px var(--inqw-spacing-md) 14px 50px;
+    border: 0;
+    border-radius: var(--inqw-radius-md);
+    background: var(--inqw-color-surface);
+    font-size: 15px;
+    font-weight: var(--inqw-font-weight-medium);
+
+    &::before {
+        position: absolute;
+        top: 14px;
+        left: var(--inqw-spacing-md);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 22px;
+        height: 22px;
+        border-radius: var(--inqw-radius-md);
+        color: var(--inqw-color-primary-contrast);
+        font-size: 14px;
+        font-weight: var(--inqw-font-weight-medium);
+        line-height: 1;
+    }
+
+    &--success {
+        background: var(--inqw-badge-success-bg);
+        color: var(--inqw-badge-success-fg);
+
+        &::before {
+            content: "\2713";
+            background: var(--inqw-color-success);
+        }
+    }
+
+    &--error {
+        background: var(--inqw-badge-danger-bg);
+        color: var(--inqw-badge-danger-fg);
+
+        &::before {
+            content: "!";
+            background: var(--inqw-color-danger);
+        }
+    }
+
+    &--info {
+        background: var(--inqw-badge-info-bg);
+        color: var(--inqw-badge-info-fg);
+
+        &::before {
+            content: "i";
+            background: var(--inqw-color-primary);
+        }
+    }
+
+    &__text {
+        margin: 0;
+        color: inherit;
+    }
+}

@@ -1,0 +1,58 @@
+.inqw-detail {
+    margin: 0;
+
+    &__section {
+        margin: 0 0 var(--inqw-spacing-lg);
+    }
+
+    &__heading {
+        margin: 0 0 var(--inqw-spacing-sm);
+        font-size: 14px;
+        font-weight: var(--inqw-font-weight-medium);
+        line-height: 20px;
+    }
+
+    &__list {
+        display: grid;
+        grid-template-columns: max-content 1fr;
+        gap: var(--inqw-spacing-xs) var(--inqw-spacing-lg);
+        margin: 0;
+
+        @media (max-width: 600px) {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    &__term {
+        color: var(--inqw-color-muted);
+    }
+
+    &__value {
+        margin: 0;
+        overflow-wrap: anywhere;
+    }
+
+    &__links {
+        margin: 0;
+        padding-left: var(--inqw-spacing-lg);
+    }
+
+    &__flow {
+        margin-bottom: var(--inqw-spacing-md);
+        padding: var(--inqw-spacing-sm);
+        border: 1px solid var(--inqw-color-border);
+        border-radius: var(--inqw-radius-sm);
+    }
+
+    &__flowform {
+        display: grid;
+        gap: var(--inqw-spacing-sm);
+    }
+
+    &__steprow {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--inqw-spacing-xs);
+        margin-bottom: var(--inqw-spacing-xs);
+    }
+}

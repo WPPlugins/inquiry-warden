@@ -1,0 +1,82 @@
+// Custom alert dialog (replaces the browser confirm). The panel carries the colour of its state: warning tint with a round icon.
+.inqw-alert {
+    position: fixed;
+    inset: 0;
+    z-index: 100000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--inqw-spacing-md);
+    background: rgb(17 24 39 / 45%);
+    font-family: var(--inqw-font-sans);
+    font-size: 14px;
+    line-height: 20px;
+
+    &__panel {
+        display: flex;
+        flex-direction: column;
+        gap: var(--inqw-spacing-lg);
+        box-sizing: border-box;
+        width: 100%;
+        max-width: 520px;
+        padding: var(--inqw-spacing-lg);
+        border-radius: var(--inqw-radius-lg);
+        background: var(--inqw-badge-danger-bg);
+        color: var(--inqw-badge-danger-fg);
+        box-shadow: 0 16px 48px rgb(17 24 39 / 30%);
+    }
+
+    &__head {
+        display: flex;
+        gap: var(--inqw-spacing-md);
+    }
+
+    &__icon {
+        display: inline-flex;
+        flex: none;
+        align-items: center;
+        justify-content: center;
+        width: 28px;
+        height: 28px;
+        border-radius: var(--inqw-radius-md);
+        background: var(--inqw-color-danger);
+        color: var(--inqw-color-primary-contrast);
+        font-size: 16px;
+        font-weight: var(--inqw-font-weight-medium);
+        line-height: 1;
+    }
+
+    &__body {
+        flex: 1;
+        min-width: 0;
+    }
+
+    &__title {
+        margin: 0 0 var(--inqw-spacing-xs);
+        color: inherit;
+        font-size: 18px;
+        font-weight: var(--inqw-font-weight-medium);
+        line-height: 28px;
+    }
+
+    &__text {
+        margin: 0;
+        color: inherit;
+    }
+
+    // The footer runs edge to edge of the panel, with a line above it.
+    &__actions {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: var(--inqw-spacing-sm);
+        margin: 0 calc(-1 * var(--inqw-spacing-lg)) calc(-1 * var(--inqw-spacing-lg));
+        padding: var(--inqw-spacing-md) var(--inqw-spacing-lg) var(--inqw-spacing-lg);
+        border-top: 1px solid var(--inqw-color-danger);
+    }
+
+    // The destructive action sits alone on the left; the others stay on the right.
+    &__start {
+        margin-right: auto;
+    }
+}

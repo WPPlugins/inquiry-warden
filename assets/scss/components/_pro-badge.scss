@@ -1,0 +1,27 @@
+.inqw-pro-badge {
+    display: inline-block;
+    padding: 1px var(--inqw-spacing-sm);
+    border-radius: var(--inqw-radius-sm);
+    background: var(--inqw-color-primary);
+    color: var(--inqw-color-primary-contrast);
+    font-size: 11px;
+    font-weight: var(--inqw-font-weight-medium);
+    letter-spacing: 0.04em;
+    line-height: 16px;
+    vertical-align: middle;
+
+    // Diagonal ribbon in the top right corner of a teaser card.
+    &--corner {
+        position: absolute;
+        top: 16px;
+        right: -36px;
+        width: 128px;
+        padding: var(--inqw-spacing-xs) 0;
+        border-radius: 0;
+        font-size: 12px;
+        text-align: center;
+        transform: rotate(45deg);
+        transform-origin: center;
+        box-shadow: none;
+    }
+}

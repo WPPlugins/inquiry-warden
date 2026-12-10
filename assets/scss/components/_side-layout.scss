@@ -1,0 +1,36 @@
+// Screens with a menu on the left (Settings, Troubleshooting): the menu stays in view while the content on the right scrolls.
+.inqw-side-layout {
+    --inqw-top-h: 65px;
+
+    display: grid;
+    grid-template-columns: 200px minmax(0, 1fr);
+    gap: var(--inqw-spacing-lg);
+    align-items: start;
+
+    @media (max-width: 960px) {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    &__menu {
+        position: sticky;
+        top: calc(var(--wp-admin--admin-bar--height, 32px) + var(--inqw-top-h) + var(--inqw-spacing-lg));
+        display: flex;
+        flex-direction: column;
+        gap: var(--inqw-spacing-md);
+
+        @media (max-width: 960px) {
+            position: static;
+        }
+    }
+
+    &__save {
+        width: 100%;
+    }
+
+    &__main {
+        display: flex;
+        flex-direction: column;
+        gap: var(--inqw-spacing-md);
+        min-width: 0;
+    }
+}

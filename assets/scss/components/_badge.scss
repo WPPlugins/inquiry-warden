@@ -1,0 +1,31 @@
+.inqw-badge {
+    display: inline-block;
+    padding: var(--inqw-spacing-xs) var(--inqw-spacing-sm);
+    border-radius: var(--inqw-radius-sm);
+    background: var(--inqw-badge-neutral-bg);
+    color: var(--inqw-badge-neutral-fg);
+    font-size: 12px;
+    font-weight: var(--inqw-font-weight-medium);
+    line-height: 16px;
+    white-space: nowrap;
+
+    &--success {
+        background: var(--inqw-badge-success-bg);
+        color: var(--inqw-badge-success-fg);
+    }
+
+    &--warning {
+        background: var(--inqw-badge-warning-bg);
+        color: var(--inqw-badge-warning-fg);
+    }
+
+    &--danger {
+        background: var(--inqw-badge-danger-bg);
+        color: var(--inqw-badge-danger-fg);
+    }
+
+    &--info {
+        background: var(--inqw-badge-info-bg);
+        color: var(--inqw-badge-info-fg);
+    }
+}

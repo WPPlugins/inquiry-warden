@@ -1,0 +1,79 @@
+.inqw-field {
+    display: flex;
+    flex-direction: column;
+    gap: var(--inqw-spacing-xs);
+
+    &__label {
+        font-size: 12px;
+        font-weight: var(--inqw-font-weight-medium);
+        line-height: 16px;
+        color: var(--inqw-color-muted);
+    }
+
+    &--group {
+        min-width: 0;
+        margin: 0;
+        padding: 0;
+        border: 0;
+    }
+
+    &--group > &__label {
+        float: left;
+        width: 100%;
+        margin-bottom: var(--inqw-spacing-xs);
+        padding: 0;
+    }
+
+    &--group > &__label + * {
+        clear: both;
+    }
+
+    &__control {
+        min-height: 36px;
+        padding: 0 var(--inqw-spacing-sm);
+        border: 1px solid var(--inqw-color-border);
+        border-radius: var(--inqw-radius-md);
+        background: var(--inqw-color-surface);
+        color: var(--inqw-color-text);
+        font: inherit;
+
+        &:hover {
+            border-color: var(--inqw-color-primary);
+        }
+    }
+
+    &__control--textarea {
+        width: 100%;
+        min-height: 88px;
+        padding: var(--inqw-spacing-sm);
+        resize: vertical;
+    }
+
+    &__error {
+        color: var(--inqw-color-danger);
+        font-size: 12px;
+    }
+}
+
+// Hover, focus and active all use the brand colour. Overrides wp-admin's blue :focus border and ring
+// (forms.css), which also hits fields without the inqw-field__control class.
+.inqw-app {
+    input:is([type="text"], [type="email"], [type="url"], [type="number"], [type="password"], [type="search"], [type="tel"], [type="date"], [type="time"], [type="datetime-local"]),
+    textarea,
+    select,
+    .inqw-field__control {
+        transition: border-color 0.15s ease, box-shadow 0.15s ease;
+
+        &:hover {
+            border-color: var(--inqw-color-primary);
+        }
+
+        &:focus,
+        &:focus-visible,
+        &:active {
+            border-color: var(--inqw-color-primary);
+            outline: 0;
+            box-shadow: none;
+        }
+    }
+}

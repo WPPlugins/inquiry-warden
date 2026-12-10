@@ -1,0 +1,145 @@
+// Troubleshooting checklist (assets/js/guide.js): head with progress, then one card per possible cause.
+.inqw-guide {
+    padding: var(--inqw-spacing-lg);
+
+    &__head {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: var(--inqw-spacing-md) var(--inqw-spacing-lg);
+        margin-bottom: var(--inqw-spacing-lg);
+        padding-bottom: var(--inqw-spacing-lg);
+        border-bottom: 1px solid var(--inqw-color-border);
+    }
+
+    &__lead {
+        flex: 1 1 320px;
+        min-width: 0;
+    }
+
+    &__side {
+        display: grid;
+        grid-template-columns: auto auto;
+        align-items: center;
+        gap: var(--inqw-spacing-sm) var(--inqw-spacing-md);
+        min-width: 240px;
+    }
+
+    &__title {
+        margin: 0 0 var(--inqw-spacing-xs);
+        font-size: 18px;
+        font-weight: var(--inqw-font-weight-medium);
+        line-height: 28px;
+    }
+
+    &__intro {
+        margin: 0;
+        color: var(--inqw-color-muted);
+    }
+
+    &__progress {
+        margin: 0;
+        color: var(--inqw-color-muted);
+        font-size: 13px;
+        font-weight: var(--inqw-font-weight-medium);
+    }
+
+    // Reset sits at the end of the first row, the meter spans the row below.
+    .inqw-button {
+        grid-row: 1;
+        grid-column: 2;
+        justify-self: end;
+    }
+
+    &__meter {
+        grid-column: 1 / -1;
+        display: block;
+        height: 6px;
+        overflow: hidden;
+        border-radius: var(--inqw-radius-md);
+        background: var(--inqw-color-surface-alt);
+        box-shadow: none;
+    }
+
+    &__meter-fill {
+        display: block;
+        width: 0;
+        height: 100%;
+        border-radius: inherit;
+        background: var(--inqw-color-primary);
+        transition: width 0.3s ease, background-color 0.3s ease;
+    }
+
+    &--complete &__meter-fill {
+        background: var(--inqw-color-success);
+    }
+
+    &__subtitle {
+        margin: 0 0 var(--inqw-spacing-md);
+        color: var(--inqw-color-muted);
+        font-size: 12px;
+        font-weight: var(--inqw-font-weight-medium);
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+    }
+
+    &__cause {
+        margin-bottom: var(--inqw-spacing-md);
+        padding: var(--inqw-spacing-md);
+        border: 1px solid var(--inqw-color-border);
+        border-radius: var(--inqw-radius-md);
+        background: var(--inqw-color-surface);
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+    }
+
+    &__cause-title {
+        display: flex;
+        align-items: flex-start;
+        gap: var(--inqw-spacing-sm);
+        margin: 0 0 var(--inqw-spacing-md);
+        font-size: 14px;
+        font-weight: var(--inqw-font-weight-medium);
+        line-height: 24px;
+    }
+
+    &__cause-num {
+        flex: none;
+        display: grid;
+        place-items: center;
+        width: 24px;
+        height: 24px;
+        border-radius: var(--inqw-radius-md);
+        background: color-mix(in srgb, var(--inqw-color-primary) 12%, transparent);
+        color: var(--inqw-color-primary);
+        font-size: 12px;
+        line-height: 1;
+    }
+
+    // Steps line up under the cause title text, not under its number.
+    &__steps {
+        display: flex;
+        flex-direction: column;
+        gap: var(--inqw-spacing-sm);
+        margin: 0;
+        padding: 0 0 0 32px;
+        list-style: none;
+    }
+
+    &__step {
+        margin: 0;
+
+        .inqw-check {
+            display: flex;
+        }
+
+        .inqw-check:has(:checked) .inqw-check__text {
+            color: var(--inqw-color-muted);
+            text-decoration: line-through;
+            text-decoration-color: color-mix(in srgb, var(--inqw-color-muted) 60%, transparent);
+        }
+    }
+}

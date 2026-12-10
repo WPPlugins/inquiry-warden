@@ -1,0 +1,80 @@
+.inqw-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--inqw-spacing-sm);
+    min-height: 36px;
+    padding: 0 var(--inqw-spacing-md);
+    border: 1px solid var(--inqw-color-border);
+    border-radius: var(--inqw-radius-md);
+    background: var(--inqw-color-surface);
+    color: var(--inqw-color-text);
+    font: inherit;
+    text-decoration: none;
+    font-weight: var(--inqw-font-weight-medium);
+    cursor: pointer;
+
+    &:hover {
+        background: var(--inqw-color-surface-alt);
+    }
+
+    &:focus-visible {
+        outline: 2px solid var(--inqw-color-focus);
+        outline-offset: 2px;
+    }
+
+    &:disabled {
+        opacity: 0.55;
+        cursor: not-allowed;
+    }
+
+    &--primary {
+        border-color: var(--inqw-color-primary);
+        background: var(--inqw-color-primary);
+        color: var(--inqw-color-primary-contrast);
+
+        &:hover {
+            background: var(--inqw-color-primary-hover);
+        }
+    }
+
+    &--danger {
+        border-color: var(--inqw-color-danger);
+        background: var(--inqw-color-danger);
+        color: var(--inqw-color-primary-contrast);
+
+        &:hover {
+            background: var(--inqw-color-danger);
+            opacity: 0.9;
+        }
+    }
+
+    // Destructive action on a tinted background: white button with danger text and border.
+    &--discard {
+        border-color: var(--inqw-color-danger);
+        color: var(--inqw-badge-danger-fg);
+
+        &:hover {
+            background: var(--inqw-badge-danger-bg);
+        }
+    }
+
+    &--link {
+        min-height: 0;
+        padding: 0;
+        border: 0;
+        background: none;
+        color: var(--inqw-color-primary);
+        text-align: left;
+
+        &:hover {
+            background: none;
+            text-decoration: underline;
+        }
+    }
+
+    &--loading {
+        opacity: 0.7;
+        cursor: progress;
+    }
+}

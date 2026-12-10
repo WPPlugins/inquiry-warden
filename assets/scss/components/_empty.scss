@@ -1,0 +1,17 @@
+.inqw-empty {
+    padding: var(--inqw-spacing-xl) var(--inqw-spacing-lg);
+    text-align: center;
+
+    &__title {
+        margin: 0 0 var(--inqw-spacing-sm);
+        font-size: 16px;
+        font-weight: var(--inqw-font-weight-medium);
+        line-height: 24px;
+    }
+
+    &__text {
+        margin: 0 auto;
+        max-width: 480px;
+        color: var(--inqw-color-muted);
+    }
+}

@@ -1,0 +1,334 @@
+// Plugin-drawn controls (see assets/js/controls.js): number stepper, date, time and colour pickers.
+// Flat: hover and focus change the border colour only; radius never above 8px.
+.inqw-ctl__native,
+.inqw-ctl__native.inqw-field__control {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    opacity: 0;
+    pointer-events: none;
+}
+
+// Native spinners and picker icons are never shown.
+.inqw-app input[type="number"]::-webkit-outer-spin-button,
+.inqw-app input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.inqw-app input[type="number"] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+
+.inqw-ctl__icon {
+    flex: none;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.inqw-stepper {
+    display: inline-flex;
+    align-self: flex-start;
+    width: fit-content;
+    align-items: stretch;
+    border: 1px solid var(--inqw-color-border);
+    border-radius: var(--inqw-radius-md);
+    background: var(--inqw-color-surface);
+    overflow: hidden;
+
+    &:hover,
+    &:focus-within {
+        border-color: var(--inqw-color-primary);
+    }
+
+    &__input.inqw-field__control,
+    &__input {
+        width: 64px;
+        min-height: 34px;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+        text-align: center;
+    }
+
+    &__btn {
+        width: 32px;
+        border: 0;
+        background: var(--inqw-color-surface-alt);
+        color: var(--inqw-color-text);
+        font-size: 16px;
+        line-height: 1;
+        cursor: pointer;
+
+        &:hover:not(:disabled) {
+            background: var(--inqw-badge-neutral-bg);
+        }
+
+        &:disabled {
+            color: var(--inqw-color-muted);
+            cursor: not-allowed;
+            opacity: 0.6;
+        }
+    }
+
+    &--disabled {
+        opacity: 0.6;
+    }
+}
+
+.inqw-picker {
+    position: relative;
+    display: inline-flex;
+    align-self: flex-start;
+
+    &__btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        min-width: 150px;
+        min-height: 36px;
+        padding: 0 10px;
+        border: 1px solid var(--inqw-color-border);
+        border-radius: var(--inqw-radius-md);
+        background: var(--inqw-color-surface);
+        color: var(--inqw-color-text);
+        font: inherit;
+        cursor: pointer;
+        box-shadow: none;
+
+        &:hover,
+        &:focus-visible,
+        &[aria-expanded="true"] {
+            border-color: var(--inqw-color-primary);
+            outline: 0;
+            box-shadow: none;
+        }
+
+        &:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        &--empty .inqw-picker__text {
+            color: var(--inqw-color-muted);
+        }
+    }
+
+    &__swatch {
+        width: 18px;
+        height: 18px;
+        border: 1px solid var(--inqw-color-border);
+        border-radius: 4px;
+    }
+
+    &__text {
+        flex: 1;
+        text-align: left;
+    }
+}
+
+// Popovers sit in the top layer of the page (or inside an open dialog).
+.inqw-pop {
+    position: fixed;
+    z-index: 100000;
+    padding: 10px;
+    border: 1px solid var(--inqw-color-border);
+    border-radius: var(--inqw-radius-md);
+    background: var(--inqw-color-surface, #ffffff);
+    color: var(--inqw-color-text, #1d2327);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.inqw-cal {
+    width: 252px;
+
+    &__head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 8px;
+    }
+
+    &__title {
+        font-weight: 600;
+    }
+
+    &__nav,
+    &__day,
+    &__link,
+    &__apply,
+    &__chip {
+        border: 0;
+        background: transparent;
+        color: inherit;
+        font: inherit;
+        cursor: pointer;
+    }
+
+    &__nav {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 30px;
+        height: 30px;
+        border-radius: var(--inqw-radius-md);
+
+        &:hover {
+            background: var(--inqw-color-surface-alt);
+        }
+    }
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(7, 1fr);
+        gap: 2px;
+    }
+
+    &__dow {
+        padding: 4px 0;
+        color: var(--inqw-color-muted);
+        font-size: 12px;
+        text-align: center;
+    }
+
+    &__day {
+        height: 32px;
+        border-radius: var(--inqw-radius-md);
+
+        &:hover:not(:disabled) {
+            background: var(--inqw-color-surface-alt);
+        }
+
+        &:focus-visible {
+            outline: 2px solid var(--inqw-color-focus);
+            outline-offset: -2px;
+        }
+
+        &:disabled {
+            color: var(--inqw-color-muted);
+            opacity: 0.4;
+            cursor: not-allowed;
+        }
+
+        &--today {
+            border: 1px solid var(--inqw-color-border);
+        }
+
+        &--selected,
+        &--selected:hover:not(:disabled) {
+            background: var(--inqw-color-primary);
+            color: #ffffff;
+        }
+    }
+
+    &__foot {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-top: 8px;
+        padding-top: 8px;
+        border-top: 1px solid var(--inqw-color-border);
+    }
+
+    &__link {
+        padding: 4px 6px;
+        border-radius: 4px;
+        color: var(--inqw-color-primary);
+        font-weight: var(--inqw-font-weight-medium);
+    }
+
+    &__apply {
+        padding: 6px 14px;
+        border-radius: var(--inqw-radius-md);
+        background: var(--inqw-color-primary);
+        color: #ffffff;
+        font-weight: var(--inqw-font-weight-medium);
+    }
+}
+
+.inqw-time {
+    &__cols {
+        display: flex;
+        gap: 6px;
+    }
+
+    &__col {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+        width: 60px;
+        max-height: 200px;
+        overflow-y: auto;
+    }
+
+    &__item {
+        padding: 6px 0;
+        border: 0;
+        border-radius: var(--inqw-radius-md);
+        background: transparent;
+        color: inherit;
+        font: inherit;
+        cursor: pointer;
+
+        &:hover {
+            background: var(--inqw-color-surface-alt);
+        }
+
+        &:focus-visible {
+            outline: 2px solid var(--inqw-color-focus);
+            outline-offset: -2px;
+        }
+
+        &--selected,
+        &--selected:hover {
+            background: var(--inqw-color-primary);
+            color: #ffffff;
+        }
+    }
+}
+
+.inqw-color {
+    width: 220px;
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 6px;
+    }
+
+    &__chip {
+        width: 28px;
+        height: 28px;
+        border: 1px solid var(--inqw-color-border);
+        border-radius: 6px;
+
+        &--on {
+            border: 2px solid var(--inqw-color-text);
+        }
+
+        &:focus-visible {
+            outline: 2px solid var(--inqw-color-focus);
+            outline-offset: 1px;
+        }
+    }
+
+    &__row {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        margin-top: 10px;
+    }
+
+    &__label {
+        color: var(--inqw-color-muted);
+        font-size: 12px;
+    }
+}

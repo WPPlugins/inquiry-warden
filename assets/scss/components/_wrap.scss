@@ -1,0 +1,21 @@
+// The wp-admin .wrap around a plugin screen: edge to edge, on the page tint, so the top bar spans the whole area.
+.inqw-wrap {
+    min-height: calc(100vh - var(--wp-admin--admin-bar--height, 32px));
+    margin: 0 0 0 -20px;
+    background: var(--inqw-color-surface-alt);
+
+    @media (max-width: 782px) {
+        margin-left: -10px;
+    }
+}
+
+// Other plugins' and WordPress' notices are not shown on plugin screens (the notice hooks are emptied in Menu::suppress_notices;
+// this catches notices printed elsewhere or injected by scripts).
+.inqw-screen #wpbody-content {
+    .notice,
+    .update-nag,
+    div.updated,
+    div.error {
+        display: none !important;
+    }
+}

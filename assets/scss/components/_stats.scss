@@ -1,0 +1,140 @@
+// Overview tiles and lists (Feature 29). Block: inqw-stats.
+.inqw-stats {
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: var(--inqw-spacing-md);
+        margin-bottom: var(--inqw-spacing-md);
+    }
+
+    &__tile {
+        --inqw-tile-accent: var(--inqw-color-primary);
+        --inqw-tile-fg: var(--inqw-color-text);
+
+        display: grid;
+        grid-template-columns: 1fr auto;
+        grid-template-areas:
+            "value icon"
+            "label label"
+            "text text";
+        align-items: center;
+        justify-content: space-between;
+        column-gap: var(--inqw-spacing-sm);
+        row-gap: var(--inqw-spacing-xs);
+        padding: 20px;
+        border: 1px solid var(--inqw-color-border);
+        border-radius: var(--inqw-radius-lg);
+        background: var(--inqw-color-surface);
+
+        &--success {
+            --inqw-tile-accent: var(--inqw-color-success);
+            --inqw-tile-fg: var(--inqw-badge-success-fg);
+
+            border-color: transparent;
+            background: var(--inqw-badge-success-bg);
+        }
+
+        &--warning {
+            --inqw-tile-accent: var(--inqw-color-warning);
+            --inqw-tile-fg: var(--inqw-badge-warning-fg);
+
+            border-color: transparent;
+            background: var(--inqw-badge-warning-bg);
+        }
+
+        &--danger {
+            --inqw-tile-accent: var(--inqw-color-danger);
+            --inqw-tile-fg: var(--inqw-badge-danger-fg);
+
+            border-color: transparent;
+            background: var(--inqw-badge-danger-bg);
+        }
+    }
+
+    &__icon {
+        display: inline-flex;
+        grid-area: icon;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        border-radius: var(--inqw-radius-md);
+        background: color-mix(in srgb, var(--inqw-tile-accent) 18%, transparent);
+        color: var(--inqw-tile-accent);
+    }
+
+    &__svg {
+        width: 22px;
+        height: 22px;
+        fill: none;
+        stroke: currentcolor;
+        stroke-width: 2.2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+    }
+
+    &__value {
+        grid-area: value;
+        font-size: 40px;
+        font-weight: var(--inqw-font-weight-medium);
+        line-height: 44px;
+        letter-spacing: -0.02em;
+        color: var(--inqw-tile-fg);
+    }
+
+    &__label {
+        grid-area: label;
+        font-size: 13px;
+        font-weight: var(--inqw-font-weight-medium);
+        line-height: 18px;
+        color: var(--inqw-tile-fg);
+    }
+
+    &__text {
+        grid-area: text;
+        font-size: 12px;
+        line-height: 16px;
+        color: var(--inqw-color-muted);
+    }
+
+    &__tile--success &__text,
+    &__tile--warning &__text,
+    &__tile--danger &__text {
+        color: var(--inqw-color-text);
+        opacity: 0.75;
+    }
+
+    &__card {
+        padding: var(--inqw-spacing-md);
+        margin-bottom: var(--inqw-spacing-md);
+    }
+
+    &__heading {
+        margin: 0 0 var(--inqw-spacing-sm);
+        font-size: 16px;
+        font-weight: var(--inqw-font-weight-medium);
+        line-height: 24px;
+    }
+
+    &__subheading {
+        margin: var(--inqw-spacing-md) 0 var(--inqw-spacing-xs);
+        font-size: 13px;
+        color: var(--inqw-color-muted);
+    }
+
+    &__list {
+        margin: 0 0 var(--inqw-spacing-md);
+        padding: 0;
+        list-style: none;
+    }
+
+    &__item {
+        padding: var(--inqw-spacing-sm) 0;
+        border-bottom: 1px solid var(--inqw-color-border);
+    }
+
+    &__link {
+        font-weight: var(--inqw-font-weight-medium);
+        color: var(--inqw-color-primary);
+    }
+}

@@ -1,0 +1,5 @@
+Inter (inter-latin.woff2, Latin subset, weights 400-500)
+Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is available with a FAQ at: https://openfontlicense.org

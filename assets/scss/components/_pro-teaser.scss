@@ -1,0 +1,24 @@
+.inqw-pro-teaser {
+    position: relative;
+    overflow: hidden;
+    border-style: dashed;
+    background: var(--inqw-color-surface-alt);
+
+    &__title {
+        margin: 0 0 var(--inqw-spacing-xs);
+        font-size: 16px;
+        font-weight: var(--inqw-font-weight-medium);
+        line-height: 24px;
+    }
+
+    &__text {
+        margin: 0 0 var(--inqw-spacing-xs);
+        color: var(--inqw-color-muted);
+    }
+
+    &__note {
+        margin: 0;
+        color: var(--inqw-color-muted);
+        font-size: 12px;
+    }
+}

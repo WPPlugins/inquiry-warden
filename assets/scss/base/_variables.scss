@@ -1,0 +1,48 @@
+// Design tokens, scoped to the root block so nothing leaks into wp-admin.
+// Source of truth: the Inquiry Warden Design System (tokens.json).
+.inqw-app,
+.inqw-alert,
+.inqw-pop {
+    --inqw-color-primary: #e65100;
+    --inqw-color-primary-contrast: #ffffff;
+    --inqw-color-primary-hover: #bf4300;
+    --inqw-color-border: #dcdcde;
+    --inqw-color-text: #111827;
+    --inqw-color-muted: #596273;
+    --inqw-color-surface: #ffffff;
+    --inqw-color-surface-alt: #f0f0f1;
+    --inqw-color-danger: #b91c1c;
+    --inqw-color-success: #15803d;
+    --inqw-color-warning: #b45309;
+    --inqw-color-focus: #1d4ed8;
+
+    --inqw-badge-neutral-bg: #eef0f3;
+    --inqw-badge-neutral-fg: #374151;
+    --inqw-badge-success-bg: #dcfce7;
+    --inqw-badge-success-fg: #166534;
+    --inqw-badge-warning-bg: #fef3c7;
+    --inqw-badge-warning-fg: #92400e;
+    --inqw-badge-danger-bg: #fee2e2;
+    --inqw-badge-danger-fg: #991b1b;
+    --inqw-badge-info-bg: #ffe0b2;
+    --inqw-badge-info-fg: #7a2e00;
+
+    --inqw-spacing-xs: 4px;
+    --inqw-spacing-sm: 8px;
+    --inqw-spacing-md: 16px;
+    --inqw-spacing-lg: 24px;
+    --inqw-spacing-xl: 32px;
+
+    --inqw-radius-sm: 4px;
+    --inqw-radius-md: 8px;
+    --inqw-radius-lg: 8px;
+
+    // Page width: content never gets wider than the max (large and extra large screens) or narrower than the min (small phones).
+    --inqw-page-max: 1440px;
+    --inqw-page-min: 320px;
+    --inqw-gutter: 24px;
+
+    --inqw-font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+    --inqw-font-weight-regular: 400;
+    --inqw-font-weight-medium: 500;
+}

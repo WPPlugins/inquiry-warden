@@ -1,0 +1,90 @@
+.inqw-app {
+    // Every screen has the same width: the sticky bar spans the whole area, the content gets one 24px gutter.
+    max-width: none;
+    margin: 0;
+    padding: 0 0 var(--inqw-spacing-xl);
+    color: var(--inqw-color-text);
+    font-family: var(--inqw-font-sans);
+    font-size: 14px;
+    line-height: 20px;
+
+    min-width: var(--inqw-page-min);
+
+    @media (max-width: 782px) {
+        --inqw-gutter: 16px;
+    }
+
+    & > :not(.inqw-top) {
+        box-sizing: border-box;
+        width: calc(100% - 2 * var(--inqw-gutter));
+        max-width: calc(var(--inqw-page-max) - 2 * var(--inqw-gutter));
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    // One rhythm for every screen: 16px between blocks, 24px between the top bar (or a WordPress notice) and the first block.
+    & > :not(.inqw-top) + :not(.inqw-top) {
+        margin-top: var(--inqw-spacing-md);
+    }
+
+    & > .inqw-top + .wp-header-end + * {
+        margin-top: var(--inqw-spacing-lg);
+    }
+
+    &__header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: var(--inqw-spacing-md);
+        margin-bottom: var(--inqw-spacing-md);
+    }
+
+    // The screen name is already shown by the active tab; it stays for screen readers.
+    &__title {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        margin: -1px;
+        padding: 0;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+    }
+
+    &__actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: var(--inqw-spacing-md);
+    }
+
+    &__subtitle {
+        margin: 0;
+        color: var(--inqw-color-muted);
+    }
+
+    &__card {
+        border: 1px solid var(--inqw-color-border);
+        border-radius: var(--inqw-radius-lg);
+        background: var(--inqw-color-surface);
+    }
+
+    // Author display rules (flex/grid) would otherwise override the [hidden] attribute.
+    [hidden][hidden] {
+        display: none;
+    }
+
+    &__body {
+        padding: var(--inqw-spacing-md);
+    }
+
+    &__live {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+    }
+}
